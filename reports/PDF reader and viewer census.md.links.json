@@ -1,0 +1,2839 @@
+{
+ "file": "PDF reader and viewer census.md",
+ "checked": 404,
+ "live": 367,
+ "blocked": 30,
+ "dead": 7,
+ "skipped": 0,
+ "results": [
+  {
+   "url": "http://ewritable.net/brands/bigme/firmware/5-7",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "http://koreader.rocks/doc",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "http://www.revoapps.com/revo-pdf-reader/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "http://www.spdpdf.com/reader/index",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://360.yandex.com/disk/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://9to5mac.com/2021/06/28/pdfpen-sold/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://acrobat.adobe.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://addons.mozilla.org/api/v5/addons/search/?q=pdf%20viewer&type=extension",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://aiusebase.com/ai-pdf-reader/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://allaboutsymbian.com/reviews/item/Adobe_Reader_25.php",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://alternativeto.net/software/stdu-viewer/",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://aminet.net/package/gfx/show/RNOPDF",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://aminet.net/package/text/dtp/gsaview",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://api.github.com/repos/kekingcn/kkFileView",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://api.github.com/repos/storytold/pdfcraft",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://api.github.com/search/repositories?q=PdfCraft+pdf",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://api.snapcraft.io/v2/snaps/info/xreader",
+   "verdict": "blocked",
+   "status": null,
+   "note": "timed out",
+   "ok": false
+  },
+  {
+   "url": "https://app.mi.com/search?keywords=PDF",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://appgallery.huawei.com/search/PDF",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://applestan.com/blog/posts/best-comic-reader-apps-iphone/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/apple-books/id364709193",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/basic-pdf-reader/id6758122438",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/dartpdf-edit-pdf-documents/id6780083686",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/documents-file-manager-docs/id364901807",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/drawboard-pdf-annotate-markup/id1086503728",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/flippy-ai-pdf-epub-reader/id6758871767",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/flyingbee-reader-pdf-reader/id1114430927",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/folio-pdf-reader-editor/id6760593014",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/foxit-pdf-editor-convert-sign/id6502907119",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/goodpdf-pdf-editor-reader/id684812309",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/ilovepdf-pdf-editor-scan/id1207332399",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/kdan-pdf-reader-edit-sign/id615956269",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/lextra-pdf-text-to-speech/id1129900267",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/nitro-pdf-pro-edit-sign/id6477621772",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-converter-editor-reader/id1459989579",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-editor-fill-edit-e-sign/id1591585643",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-editor-fill-edit-sign-pdf/id1672899598",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-editor-fill-sign-edit/id6453159147",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-editor-pdf-book-reader/id1354910662",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-editor-pdf-reader-signer/id6469578160",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-editor-scan-reader/id6751838524",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-editor/id1532638515",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-lite-pdf-editor-reader/id6766692782",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-office-acrobat-pro-expert/id1519417627",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-pro-reader-editor-forms/id454936656",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-professional-pdf-edit-read/id1071044671",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-professional-suite/id725408432",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-reader-converter/id6496689357",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-reader-for-adobe-pdf/id1644669029",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-reader-pdf-editor-convert/id6443466990",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-reader-pro-edit-sign/id825459243",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-reader-pro-read-edit/id919472673",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-toolkit-scanner-editor/id6761996589",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-vault-document-app/id1599303874",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf-viewer-by-nutrient/id1120099014",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdf2box-pdf-editor/id6757252895",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdfelement-edit-scan-pdf/id1470732135",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdfgear-pdf-editor-reader/id6469021132",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdfin-pdf-edit-convert-pdf-png/id6458706761",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/pdfscanner-scanning-and-ocr/id410968114",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/ready-pdf/id6478390655",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/smallpdf-scanner-pdf-editor/id1485259500",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/text-to-speech-pdf-reader/id1519637964",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/washidoc-pdf-editor-scanner/id6784829034",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.apple.com/us/app/wps-office-ai-doc-pdf-sheet/id1468073139",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.gnome.org/Papers/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.microsoft.com/detail/9mwlgh3zc5kn",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.microsoft.com/detail/9nh5rsgt4h0j",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apps.nextcloud.com/apps/files_pdfviewer",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apryse.com/alternatives/nutrient",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apryse.com/blog/news/pdftron-rebrands-as-apryse",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://apryse.com/products/webviewer",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://archive.org/details/tucows_173536_Adobe_Reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://bestappsforandroid.com/best-pdf-editor-apps-for-android",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://blog.adobe.com/en/publish/2026/07/22/acrobat-brings-powerful-pdf-workflows-to-whatsapp",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://blog.the-ebook-reader.com/2026/04/16/amazon-pulling-the-plug-on-kindle-for-pc-on-june-30th/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://bookfere.com/post/1072.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=1663033",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chatgpt.com/features/chat-with-pdfs",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chromewebstore.google.com/detail/adobe-acrobat-pdf-edit-co/efaidnbmnnnibpcajpcglclefindmkaj",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chromewebstore.google.com/detail/dochub-sign-pdf-from-gmai/mjgcgnfikekladnkhnimljcalfibijha",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chromewebstore.google.com/detail/google-scholar-pdf-reader/dahenjhkoodjbpjheillcadbppiidmhp",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chromewebstore.google.com/detail/hypothesis-web-pdf-annota/bjfhmglciegochdpefhhlphglcehbmek",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chromewebstore.google.com/detail/open-in-pdf-reader/cehiomcamjpnfmemkmpjadaclohoibgo",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chromewebstore.google.com/detail/pdf-reader-and-editor/ieepebpjnkhaiioojkepfniodjmjjihl",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chromewebstore.google.com/detail/pdf-viewer/jdlkkmamiaikhfampledjnhhkbeifokk",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chromewebstore.google.com/detail/pdf-viewer/oemmndcbldboiebfnladdacbdfmadadm",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chromewebstore.google.com/search/native%20pdf%20viewer?hl=en",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chromewebstore.google.com/search/zotero%20connector?hl=en",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://chromium.googlesource.com/chromium/src/+/main/pdf/README.md",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://code-industry.net/get-masterpdfeditor",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://code-industry.net/masterpdfeditor/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://community.adobe.com/announcements-14/adobe-retires-fill-sign-switch-to-acrobat-reader-6729",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://crates.io/api/v1/crates/stet-viewer",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://crates.io/api/v1/crates?q=pdf+renderer",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://deftpdf.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://developer.android.com/develop/ui/views/layout/pdf/pdf-viewer",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://developer.apple.com/documentation/pdfkit",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://developer.apple.com/download/files/CarPlay-Developer-Guide.pdf",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Navigator/pdfViewerEnabled",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Navigator/plugins",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_a.45.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://discussions.apple.com/thread/255377371",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://dl.flathub.org/repo/appstream/x86_64/appstream.xml.gz",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/build-with-claude/files",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://docs.stirlingpdf.com/Desktop/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://documenso.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://download-support.webapps.microsoft.com/phones/files/guides/Nokia_9300i_Adobe_Reader_en.pdf",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://dropbox.tech/application/annotations-on-document-previews",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.st-computer.org/news/2001/10/17/pdf-viewer-for-the-atari/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/ABBYY_FineReader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adobe_Acrobat",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adobe_Acrobat_version_history",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adobe_Digital_Editions",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adobe_Reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bluebeam_Software,_Inc.",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/CM/ECF",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Evince",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Foxit_PDF_Reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/GNOME_Web",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ghostscript",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/History_of_PDF",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Javelin_PDF_Reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Konqueror",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_PDF_software",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/MuPDF",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nitro_Software",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/ONLYOFFICE",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/PDF-XChange_Viewer",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/PDF.js",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/PDF_Arranger",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/PDF_Studio",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/PDFgear",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Papers_(software)",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Preview_(macOS)",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Readdle",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/STDU_Viewer",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/SignNow",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Skim_(software)",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Smallpdf.com",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sony_Reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Special:Search",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sumatra_PDF",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/UC_Browser",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Utopia_Documents",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://esignatures.com/pricing",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://explore.microsoft.com/en-us/edge/features/pdf-reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://f-droid.org/en/packages/io.github.quantember.lector",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://faq.whatsapp.com/1042420201520291",
+   "verdict": "blocked",
+   "status": 400,
+   "note": "HTTP Error 400: Bad Request",
+   "ok": false
+  },
+  {
+   "url": "https://fileinfo.com/software/google/photos",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://flathub.org/api/v2/appstream/com.adobe.Reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://flathub.org/api/v2/appstream/org.cubocore.CorePDF",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://flathub.org/api/v2/appstream/org.gnome.Evince",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://flathub.org/api/v2/appstream/org.gnome.Papers",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://getartcraft.com",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://getbookshelves.app/alternatives/marvin",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/JakubMelka/PDF4QT",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/buggins/coolreader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/chromium/pdfium/blob/main/LICENSE",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/embedpdf/embed-pdf-viewer",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/gaoxingzaq/kkFileView",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/jimmejardine/qiqqa-open-source",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/koreader/koreader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/linuxmint/xreader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/mate-desktop/atril",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/mozilla/pdf.js",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/naihe2010/apvlv",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/offa/android-foss",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/pdfarranger/pdfarranger",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/pdfpc/pdfpc",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/signalapp/Signal-Desktop/issues/1260",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/vincent-uden/miro",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/zed-industries/zed/discussions/47094",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://goodereader.com/blog/kindle/sideloaded-kindle-colorsoft-pdf-files-do-not-show-up-in-color",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://goodreader.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://guides.gradescope.com/hc/en-us/articles/21864315441677-Submitting-a-PDF-for-an-assignment",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://heliumpdf.com/",
+   "verdict": "dead",
+   "status": null,
+   "note": "host does not resolve",
+   "ok": false
+  },
+  {
+   "url": "https://help.barnesandnoble.com/hc/en-us/articles/5582527139739-Using-NOOK-for-Web",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://help.barnesandnoble.com/hc/en-us/sections/26336578607131-Retired-NOOK-Devices",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://help.boox.com/hc/en-us/articles/10701482227732-Take-Notes-on-Books",
+   "verdict": "dead",
+   "status": 404,
+   "note": "not found",
+   "ok": false
+  },
+  {
+   "url": "https://help.kobo.com/hc/en-us/articles/1500001927562-Write-notes-in-your-book-with-Kobo-Stylus",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://help.kobo.com/hc/en-us/articles/360017763713-File-formats-your-Kobo-eReader-and-Kobo-Books-app-support",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://helpx.adobe.com/acrobat/faq-acrobat-2020.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/acrobat/kb/eol-adobe-reader-touch-version-2016.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/sign/web/get-started/faq.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/support/programs/eol-matrix.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://heyzine.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://highlightsapp.net/pro",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://hypers.dev/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://investors.autodesk.com/news-releases/news-release-details/autodesk-completes-plangrid-acquisition",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://ir.thomsonreuters.com/static-files/a4ccef57-38eb-4d33-99db-334e9247999e",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://issuu.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=1438616606&country=kr",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=1514322479&country=th",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=368377690&country=us",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=469337564&country=cn",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=599852710&country=cn",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=6738806904&country=kr",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://itunes.apple.com/lookup?id=946930094&country=us",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://itunes.apple.com/search?term=pdf%20reader&country=us&entity=macSoftware",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://itunes.apple.com/search?term=pdf&country=jp&entity=software&limit=200",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://itunes.apple.com/search?term=pdf&country=us&media=software&entity=software",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://kb.foxit.com/s/articles/4405095217044-What-products-are-supported",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://launchpad.net/qpdfview/+download",
+   "verdict": "dead",
+   "status": null,
+   "note": "host does not resolve",
+   "ok": false
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/answers/questions/4623392/changing-default-programs-for-viewing-attachments",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-pdf",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-ios",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://lightpdf.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://marketplace.microsoft.com/en-us/product/drawboardptyltd.drawboardpdf",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://mcelroy.com.au/free-pdf-readers/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://mil.ad/blog/2025/supernote-in-sioyek.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://mobile.phoneky.com/java-software/pdf",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://netz-barrierefrei.de/en/checking-pdf-nvda.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://okular.kde.org/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://okular.kde.org/eco/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://okular.kde.org/formats/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://p2infohouse.org/ref/45/44924.pdf",
+   "verdict": "dead",
+   "status": null,
+   "note": "host does not resolve",
+   "ok": false
+  },
+  {
+   "url": "https://pacer.uscourts.gov/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://pages.cs.wisc.edu/~ghost/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://palmdb.net/app/adobe-reader",
+   "verdict": "blocked",
+   "status": null,
+   "note": "timed out",
+   "ok": false
+  },
+  {
+   "url": "https://pdf-docu.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://pdf.wondershare.com/store/mac-individuals.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://pdf24.org/en/reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://pdfcandy.com/pricing.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://pdfcoffee.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://pdfexpert.com/pricing",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=alldocumentreader.office.viewer.filereader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=cn.wps.moffice_eng",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.adobe.reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=com.intsig.camscanner",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=org.readera",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://play.google.com/store/apps/details?id=pdf.reader.pdfviewer.pdfeditor",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://play.google.com/store/apps/developer?id=reGenesis%2BAg",
+   "verdict": "dead",
+   "status": 404,
+   "note": "not found",
+   "ok": false
+  },
+  {
+   "url": "https://poppler.freedesktop.org/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://press.bluebeam.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://proton.me/support/drive-previewable-file-types",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://publications.lexmark.com/publications/Embedded_Web_Server/AG/html/en/ews-configuring-scan-settings-group.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://pwmt.org/projects/zathura/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://raw.githubusercontent.com/ArtifexSoftware/mupdf/master/COPYING",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://raw.githubusercontent.com/johnfactotum/foliate/gtk4/README.md",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://raw.githubusercontent.com/storytold/pdfcraft/main/README.md",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://release.gnome.org/49/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://remarkable.com/explore/article/5-import-and-annotate",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://remarkable.com/products/remarkable-paper/pro/details/features",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://services.addons.thunderbird.net/en-us/thunderbird/tag/attachment?appver=any&atype=1&sort=updated",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://setapp.com/apps/pdf-owl",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://setapp.com/how-it-works",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://shop.boox.com/products/palma2",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://sign.dropbox.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://sign.dropbox.com/dropbox-sign-rebrand-faqs",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://sioyek.info/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://sj.qq.com/appdetail/com.foxit.mobile.pdf.lite",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://sj.qq.com/appdetail/com.maruitech.pdfplus",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://sj.qq.com/appdetail/com.xundupdf.reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://sj.qq.com/search?q=PDF%E9%98%85%E8%AF%BB%E5%99%A8",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://smallpdf.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://smallpdf.com/download/mac",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://source.android.com/docs/core/ota/modular-system/documentsui",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://sources.debian.org/data/main/c/coolreader/3.2.59+git20260725+ds-4/debian/control",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://support.abbyy.com/hc/en-us/articles/4402182910994-How-to-purchase-a-subscription-for-ABBYY-apps-on-Android-Discontinued",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://support.apple.com/guide/books",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.apple.com/guide/books/welcome/mac",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.apple.com/guide/freeform",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.apple.com/guide/ipad",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.apple.com/guide/iphone",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.apple.com/guide/iphone/open-and-view-pdfs-and-images-iph7a0cdad0c/ios",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.apple.com/guide/preview/welcome/mac",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.atlassian.com/confluence-cloud/docs/insert-the-pdf-macro/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.bluebeam.com/bluebeam-cloud/how-to/use-bluebeam-macos.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.bluebeam.com/revu/resources/revu-20-eol.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://support.google.com/chrome/answer/16215622",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.google.com/chrome/answer/16215622?hl=en&co=GENIE.Platform%3DAndroid",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.google.com/chromebook/answer/12453461",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.google.com/files/answer/15949407?hl=en",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.google.com/photos/thread/347745397/want-to-save-a-photo-as-pdf?hl=en",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.microsoft.com/en-au/topic/retirement-of-microsoft-lens-fc965de7-499d-4d38-aeae-f6e48271652d",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.microsoft.com/en-us/lens/retirement-of-microsoft-lens",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.microsoft.com/en-us/office/add-a-pdf-to-your-office-file-74819342-8f00-4ab4-bcbe-0f3df15ab0dc",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.microsoft.com/en-us/office/open-save-and-edit-attachments-received-in-outlook-92f87f3f-1085-425a-87f6-08d43c19b43d",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.microsoft.com/en-us/office/send-a-file-picture-or-link-in-microsoft-teams-0e930dcd-46fd-42c3-8d7d-15af4f9bcfca",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.microsoft.com/en-us/powerpoint/insert-pdf-file-content-into-a-powerpoint-presentation",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.microsoft.com/en-us/word/opening-pdfs-in-word",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.mozilla.org/en-US/kb/view-pdf-files-firefox-or-choose-another-viewer",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.pocketbook-int.com/fw/740/u/6.5.765/rn/ww/RN_PB_InkPad_3_EN.pdf",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.supernote.com/en_US/organizing/contents-bookmarks-and-annotations",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0075023",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://techcrunch.com/2025/08/08/rip-microsoft-lens-a-simple-little-app-thats-getting-replaced-by-ai/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://telegram.org/faq",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://tools.pdf24.org/en/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://tools.pdf24.org/en/install-app",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://tools.sodapdf.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://updf.com/pricing-individuals/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://weasis.org/en/dicom-viewer-comparison/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://web.archive.org/web/20151205121858/https://addons.mozilla.org/en-US/firefox/addon/pdfjs/",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/2016/http://www.gdayreader.com/",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20221006020600/https://forums.foxitsoftware.com/forum/portable-document-format-pdf-tools/foxit-reader/180532-linux-how-to-get-automatically-updates-for-foxit-reader-free-version",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://webcatalog.io/en/apps/gopdf",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://wiki.archlinux.org/title/PDF,_PS_and_DjVu",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://wiki.mobileread.com/wiki/Adobe_Reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://workspaceupdates.googleblog.com/2026/10/now-generally-available-preview-client-side-encrypted-PDF-and-image-files-directly-in-google-drive.html",
+   "verdict": "dead",
+   "status": 404,
+   "note": "not found",
+   "ok": false
+  },
+  {
+   "url": "https://www.abdevelopment.ca/blog/reading-pdfs-windows-mobile-device/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.adobe.com/acrobat/hub/how-to-read-pdfs-on-android.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://www.adobe.com/acrobat/pdf-reader.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://www.adobe.com/acrobat/plans.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://www.adobe.com/au/accessibility/products/acrobat.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://www.airslate.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.amazon.com/All-new-Amazon-Kindle-Paperwhite-glare-free/dp/B0CFPJYX7P",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TNtSm13k3txFI4EvDV",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://www.androidauthority.com/open-pdf-files-chrome-android-3505618/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.appbrain.com/app/oceanofpdf/com.oceanreads.app",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://www.appbrain.com/app/pdf-reflow-book-reader/pdf.reader.reflow",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://www.apple.com/newsroom/2025/06/ipados-26-introduces-powerful-new-features-that-push-ipad-even-further/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.aryat.com/mobile-pdf/",
+   "verdict": "blocked",
+   "status": null,
+   "note": "<urlopen error [Errno 104] Connection reset by peer>",
+   "ok": false
+  },
+  {
+   "url": "https://www.atarimania.com/games/atari-st-utilities-ghostscript-46265",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.augmentedtext.info/reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.canva.com/help/import-and-edit-pdfs-canva/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.cgl.ucsf.edu/home/meng/dicom/viewers.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.coolpdf.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.courtlistener.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.datastudios.org/post/can-copilot-read-uploaded-pdfs-in-a-chatbot-like-chatgpt-does",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.docento.app/blog/note-taking-with-pdfs-in-notion",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.dochub.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.docuseal.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.docusign.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.draftsight.com/media/import-pdf-drawings",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.drawboard.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.drawboard.com/compare/drawboardpdf-v-bluebeam",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.drawboard.com/pdf",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.epubor.com/amazon-to-discontinue-legacy-kindle-for-pc-on-june-30-2026.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.fastmail.help/hc/en-us/articles/360060591253-Sending-and-receiving-attachments",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.faststone.org/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.fichier-pdf.fr/2016/07/17/prise-en-main-de-adobe-reader/prise-en-main-de-adobe-reader.pdf",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.firefox.com/en-US/features/pdf-editor/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.foxit.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.foxit.com/pdf-editor/mobile/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.foxit.com/pdf-editor/pricing/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.foxitsoftware.com/pdf-reader/version-history.php",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.ghostgum.com.au/software/gsview.htm",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.glyphandcog.com/news.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.glyphandcog.com/opensource.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.gonitro.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.gonitro.com/user-guide/pro/article/preview-pdf-files",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.ilovepdf.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.ilovepdf.com/desktop",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.kofax.com/en/products/power-pdf/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.macworld.com/article/3139330",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.majorgeeks.com/files/details/nitro_pdf_reader.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.merlot.org/merlot/viewMaterial.htm?id=819230",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.mobileread.com/forums/showthread.php?t=355976",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.mozilla.org/en-US/firefox/android/111.0/releasenotes/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.nemetschek.com/en/news-media/ngroup-brings-ai-to-aec-with-max-releases",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.netzwoche.ch/news/2026-07-15/smallpdf-verkauft-pdf-tools-an-apryse",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.nobloatpdf.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.notion.com/help/embed-and-connect-other-apps",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.nutrient.io/viewer/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.onlyoffice.com/office-suite.aspx",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.onlyoffice.com/pdf-editor",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.pcmag.com/picks/the-best-pdf-editor",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://www.pdf-xchange.com/product/pdf-xchange-viewer/history",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.pdf.co/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.pdf.iconbar.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.pdf24.org/en/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.pdfarchitect.com/",
+   "verdict": "dead",
+   "status": null,
+   "note": "host does not resolve",
+   "ok": false
+  },
+  {
+   "url": "https://www.pdfgear.com/online-tools/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.pdfonline.org/pdf-reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.powermapper.com/tests/screen-readers/pdf/pdf-untagged",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/bluebeam-software-debuts-new-integration-into-bentley-projectwise--for-real-time-collaboration-151508385.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.qoppa.com/pdfstudio/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.qoppa.com/pdfstudioviewer/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.samsung.com/ph/support/mobile-devices/how-to-use-the-samsung-email-app-and-how-to-open-attachments-on-a-galaxy-phone",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.schneider.im/adobe-acrobat-perpetual-end-of-sales-support/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.section508.gov/training/pdfs/aed-cop-pdf02/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.sejda.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.sodapdf.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.sodapdf.com/pricing/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.softerviews.org/FastStoneViewer.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.solidworks.com/sites/default/files/2021-05/ebook-AutoCAD-to-DraftSight.pdf",
+   "verdict": "blocked",
+   "status": null,
+   "note": "timed out",
+   "ok": false
+  },
+  {
+   "url": "https://www.sony.com/electronics/support/reader-digital-book-prs-t-series",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://www.sweetshark.com/",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://www.syncfusion.com/pdf-viewer-sdk",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.systweakpdfeditor.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.techradar.com/best/best-pdf-readers-for-windows",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.techsupportalert.com/best-free-non-adobe-pdf-reader.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.thomsonreuters.com/en/press-releases/2023/august/thomson-reuters-completes-acquisition-of-casetext-inc",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.tracker-software.com/product/pdf-xchange-editor",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.turnitin.com/products/gradescope/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.vigay.com/psion/links.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.washington.edu/accesstech/documents/check-pdfs",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.windowscentral.com/pdf-reader-available-windows-phone-8",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.wondershare.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.wps.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.xpdfreader.com/download.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.yashrajsolutions.com/lightweight-pdf-reader-android",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.yumpu.com/en",
+   "verdict": "live",
+   "status": 202,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.zoho.com/office/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.zoho.com/writer/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.zotero.org/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://xelitan.com/app/xelitan-pdf-reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://xodo.com/pdf-studio/free-pdf-reader",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://yousign.com/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E8%BD%AF%E4%BB%B6",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  }
+ ],
+ "skipped_urls": []
+}

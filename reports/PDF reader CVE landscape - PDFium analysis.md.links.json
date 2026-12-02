@@ -1,0 +1,998 @@
+{
+ "file": "PDF reader CVE landscape - PDFium analysis.md",
+ "checked": 141,
+ "live": 141,
+ "blocked": 0,
+ "dead": 0,
+ "skipped": 0,
+ "results": [
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-3189",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-3198",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-7900",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-7901",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-7902",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-7903",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-7944",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-7945",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-7947",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-9647",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1225",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1239",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1245",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1259",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1271",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1273",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1279",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1282",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1302",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1359",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-6581",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-6756",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-6758",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-6775",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-6776",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-6778",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-6779",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-10403",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1613",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1619",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1626",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1628",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1645",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1651",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1681",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1685",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1686",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5139",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5140",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5151",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5152",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5154",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5157",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5158",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5159",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5183",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5184",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5203",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5210",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5211",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5216",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5220",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5223",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-1000424",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-15408",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-15410",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-15411",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5032",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5034",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5036",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5039",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5057",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5095",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5108",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5111",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5114",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5126",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-5127",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-16076",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-17461",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-17469",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-17481",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-18336",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-20065",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-6031",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-6072",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-6088",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-6120",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-6144",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-6170",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-13679",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-13706",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-13721",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-13736",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5756",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5762",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5772",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5792",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5795",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5805",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5820",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5821",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5854",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5855",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5860",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5868",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15989",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-16002",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-16029",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-6398",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-6458",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-6513",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21190",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21217",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21218",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21219",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-37984",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0306",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-5846",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-5847",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-7973",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-1918",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59933",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10002",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110155",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113022",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11303",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11304",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11305",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11306",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11307",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118345",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121113",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121166",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121179",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14108",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14404",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17875",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18012",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-2648",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4455",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5889",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6305",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6306",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6361",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87585",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93381",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93382",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95338",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9958",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9960",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  }
+ ],
+ "skipped_urls": []
+}

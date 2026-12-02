@@ -1,0 +1,26 @@
+{
+  "name": "pdf-coroners-table",
+  "productName": "PDF Coroner's Table",
+  "version": "1.0.0",
+  "description": "Offline PDF authoring engine and forensic dissector",
+  "private": true,
+  "main": "main.js",
+  "license": "UNLICENSED",
+  "scripts": {
+    "vendor": "node scripts/vendor.mjs",
+    "start": "electron .",
+    "smoke": "PDF_SMOKE=1 electron .",
+    "test": "node --test test/*.test.mjs",
+    "specimen": "node scripts/make-specimen.mjs",
+    "dist": "node scripts/make-dist.mjs"
+  },
+  "devDependencies": {
+    "@babel/standalone": "7.29.0",
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@fontsource/ibm-plex-sans": "^5.2.5",
+    "electron": "^45.2.1",
+    "jsdom": "^24.1.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

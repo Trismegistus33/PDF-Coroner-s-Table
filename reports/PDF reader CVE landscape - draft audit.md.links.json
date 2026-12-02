@@ -1,0 +1,41 @@
+{
+ "file": "PDF reader CVE landscape - draft audit.md",
+ "checked": 4,
+ "live": 2,
+ "blocked": 2,
+ "dead": 0,
+ "skipped": 1,
+ "results": [
+  {
+   "url": "https://github.com/advisories/GHSA-hq66-cqwq-w95j",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb26-141.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb26-43.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  }
+ ],
+ "skipped_urls": [
+  "https://cveawg.mitre.org/api/cve/"
+ ]
+}

@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./resource-map.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="./fonts/ibm-plex-sans.css" rel="stylesheet">
+<link href="./fonts/ibm-plex-mono.css" rel="stylesheet">
+<style>
+  body { margin: 0; background: #0e0f11; }
+  a { color: #4b9bff; text-decoration: none; }
+  a:hover { color: #7ab6ff; }
+  @keyframes dashflow { to { stroke-dashoffset: -28; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  ::-webkit-scrollbar { width: 9px; height: 9px; }
+  ::-webkit-scrollbar-thumb { background: #2a2f36; border-radius: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  input::placeholder { color: #4a515a; }
+  [data-tabstrip]::-webkit-scrollbar { height: 0; }
+  .resize-handle-x { cursor: col-resize; flex: none; width: 4px; background: transparent; transition: background .15s; }
+  .resize-handle-x:hover, .resize-handle-x.dragging { background: #2a2f36; }
+  .resize-handle-y { cursor: row-resize; flex: none; height: 4px; background: transparent; transition: background .15s; }
+  .resize-handle-y:hover, .resize-handle-y.dragging { background: #2a2f36; }
+  .editor-area { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; line-height: 16px; border: none; outline: none; resize: none; width: 100%; box-sizing: border-box; padding: 10px 14px; background: #f5f6f7; color: #1a1d21; }
+  .editor-area::selection { background: #bcd4f0; }
+</style>
+</helmet>
+<div style="display:flex;flex-direction:column;height:100vh;min-height:700px;overflow:hidden;background:#0e0f11;color:#e7eaee;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:12px">
+
+  <input type="file" accept=".pdf,application/pdf" ref="{{ fileRef }}" onChange="{{ onPick }}" style="display:none"></input>
+
+  <!-- title bar -->
+  <div style="display:flex;align-items:center;gap:10px;height:30px;flex:none;padding:0 10px;background:#15171a;border-bottom:1px solid #23282e">
+    <div style="display:flex;align-items:center;gap:7px">
+      <div style="width:13px;height:13px;border-radius:3px;display:grid;place-items:center;font:600 8px/1 'IBM Plex Mono',monospace;color:#0e0f11;background:{{ accent }}">P</div>
+      <span style="font-weight:600;font-size:11.5px;letter-spacing:.2px;white-space:nowrap">PDF Coroner's Table</span>
+    </div>
+    <div style="flex:1;min-width:0;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#9aa3ad;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ titleLine }}</div>
+    <div style="display:flex;gap:6px;flex:none">
+      <div style="width:9px;height:9px;border-radius:50%;background:#2a2f36"></div>
+      <div style="width:9px;height:9px;border-radius:50%;background:#2a2f36"></div>
+      <div style="width:9px;height:9px;border-radius:50%;background:#2a2f36"></div>
+    </div>
+  </div>
+
+  <!-- menu bar -->
+  <div style="display:flex;align-items:center;gap:2px;height:28px;flex:none;min-width:0;padding:0 8px;background:#121417;border-bottom:1px solid #1e2227;font-size:11.5px;color:#b9c0c8;position:relative;z-index:40">
+    <sc-for list="{{ menus }}" as="m" hint-placeholder-count="5">
+      <div data-menu="1" style="position:relative;flex:none">
+        <div onClick="{{ m.toggle }}" style="padding:3px 8px;border-radius:4px;cursor:pointer;white-space:nowrap;background:{{ m.bg }};color:{{ m.fg }}" style-hover="background:#1e2227">{{ m.name }}</div>
+        <sc-if value="{{ m.open }}" hint-placeholder-val="{{ false }}">
+          <div style="position:absolute;top:26px;left:0;min-width:248px;padding:5px;border-radius:7px;background:#1b1e22;border:1px solid #2a2f36;box-shadow:0 14px 40px rgba(0,0,0,.6)">
+            <sc-for list="{{ m.items }}" as="i" hint-placeholder-count="5">
+              <div onClick="{{ i.action }}" style="display:flex;align-items:center;gap:10px;padding:5px 8px;border-radius:5px;cursor:pointer;white-space:nowrap;height:{{ i.h }};border-top:1px solid {{ i.sep }};color:{{ i.fg }}" style-hover="background:#262b31">
+                <span style="width:11px;flex:none;font-family:'IBM Plex Mono',monospace;font-size:10px;color:{{ accent }}">{{ i.check }}</span>
+                <span style="font-size:11.5px">{{ i.label }}</span>
+                <span style="margin-left:auto;flex:none;font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#666e78">{{ i.hint }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+      </div>
+    </sc-for>
+    <div style="flex:1;min-width:8px"></div>
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#666e78;white-space:nowrap">{{ outDirLine }}</span>
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;margin-left:10px;white-space:nowrap;color:{{ engineColor }}">{{ engineLine }}</span>
+  </div>
+
+  <!-- toolbar -->
+  <div style="display:flex;align-items:center;gap:7px;height:38px;flex:none;min-width:0;overflow:hidden;padding:0 10px;background:#15171a;border-bottom:1px solid #23282e;white-space:nowrap">
+    <div onClick="{{ openFile }}" style="display:flex;align-items:center;gap:6px;flex:none;padding:4px 10px;border:1px solid #2a2f36;border-radius:5px;background:#1b1e22;font-size:11.5px;cursor:pointer" style-hover="border-color:#39414a">
+      <span style="color:#9aa3ad;font-family:'IBM Plex Mono',monospace">▤</span> Open .pdf
+    </div>
+    <div onClick="{{ run }}" style="display:flex;align-items:center;gap:7px;flex:none;padding:4px 12px;border-radius:5px;font-size:11.5px;font-weight:500;cursor:pointer;color:{{ runFg }};background:{{ runBg }}" style-hover="filter:brightness(1.1)">
+      <span style="font-family:'IBM Plex Mono',monospace">{{ runGlyph }}</span> {{ runLabel }}
+    </div>
+    <div style="width:1px;height:18px;background:#2a2f36;margin:0 2px;flex:none"></div>
+    <sc-for list="{{ flags }}" as="fl" hint-placeholder-count="3">
+      <div onClick="{{ fl.toggle }}" style="flex:none;padding:3px 9px;border-radius:4px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;cursor:pointer;white-space:nowrap;border:1px solid {{ fl.bd }};color:{{ fl.fg }};background:{{ fl.bg }}">{{ fl.label }}</div>
+    </sc-for>
+    <div style="width:1px;height:18px;background:#2a2f36;margin:0 2px;flex:none"></div>
+    <div onClick="{{ fit }}" style="flex:none;padding:4px 9px;border:1px solid #2a2f36;border-radius:5px;background:#1b1e22;font-size:11.5px;cursor:pointer" style-hover="border-color:#39414a">Fit <span style="color:#666e78;font-family:'IBM Plex Mono',monospace">F</span></div>
+    <div onClick="{{ relayout }}" style="flex:none;padding:4px 9px;border:1px solid #2a2f36;border-radius:5px;background:#1b1e22;font-size:11.5px;cursor:pointer" style-hover="border-color:#39414a">Auto-layout <span style="color:#666e78;font-family:'IBM Plex Mono',monospace">L</span></div>
+    <div style="flex:1;min-width:8px"></div>
+    <span style="flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:{{ artifactColor }}">{{ artifactLine }}</span>
+    <div style="display:flex;align-items:center;gap:1px;flex:none;margin-left:8px;border:1px solid #2a2f36;border-radius:5px;overflow:hidden">
+      <div onClick="{{ zoomOut }}" style="padding:3px 9px;background:#1b1e22;cursor:pointer;font-family:'IBM Plex Mono',monospace">−</div>
+      <div style="padding:3px 7px;background:#121417;font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#b9c0c8;min-width:34px;text-align:center">{{ zoomLabel }}</div>
+      <div onClick="{{ zoomIn }}" style="padding:3px 9px;background:#1b1e22;cursor:pointer;font-family:'IBM Plex Mono',monospace">+</div>
+    </div>
+  </div>
+
+  <!-- main row: sidebar | canvas+drawer | right panel -->
+  <div style="display:flex;flex:1;min-height:0">
+
+    <!-- LEFT SIDEBAR -->
+    <div style="width:{{ sidebarW }}px;flex:none;display:{{ sidebarDisplay }};flex-direction:column;background:#121417;border-right:1px solid #1e2227;overflow:hidden;min-width:0">
+      <div style="padding:9px 10px 7px;border-bottom:1px solid #1e2227">
+        <div style="display:flex;align-items:baseline;gap:6px">
+          <span style="width:6px;height:6px;border-radius:50%;flex:none;background:{{ dotColor }}"></span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ fileLabel }}</span>
+          <span style="margin-left:auto;flex:none;font-family:'IBM Plex Mono',monospace;font-size:10px;color:#666e78">{{ fileSize }}</span>
+        </div>
+        <div style="font-size:10px;color:#666e78;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ fileSub }}</div>
+        <input value="{{ filter }}" onChange="{{ onFilter }}" ref="{{ filterRef }}" placeholder="Filter objects…  /" style="margin-top:8px;width:100%;box-sizing:border-box;padding:5px 8px;border-radius:4px;border:1px solid #2a2f36;background:#0e0f11;color:#e7eaee;font-family:'IBM Plex Mono',monospace;font-size:10.5px;outline:none"></input>
+      </div>
+      <div style="flex:1;overflow-y:auto;padding:6px 0 14px">
+        <sc-for list="{{ groups }}" as="g" hint-placeholder-count="5">
+          <div style="margin-bottom:4px">
+            <div onClick="{{ g.toggle }}" style="display:flex;align-items:center;gap:6px;padding:5px 10px;cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.6px;color:#9aa3ad">
+              <span style="font-size:8px;color:#666e78">{{ g.caret }}</span>{{ g.name }}
+              <span style="margin-left:auto;color:#4a515a">{{ g.count }}</span>
+            </div>
+            <sc-for list="{{ g.items }}" as="it" hint-placeholder-count="6">
+              <div onClick="{{ it.select }}" onDoubleClick="{{ it.open }}" style="display:flex;align-items:center;gap:7px;padding:4px 10px 4px 22px;cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:10.5px;border-left:2px solid {{ it.mark }};background:{{ it.bg }};color:{{ it.fg }}" style-hover="background:#1b1e22">
+                <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0">{{ it.label }}</span>
+                <span style="margin-left:auto;flex:none;white-space:nowrap;font-size:9.5px;color:{{ it.metaColor }}">{{ it.meta }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+
+    <!-- sidebar resize handle -->
+    <div onMouseDown="{{ startSidebarResize }}" onDblClick="{{ resetSidebarW }}" class="resize-handle-x" style="display:{{ sidebarResizeDisplay }}"></div>
+
+    <!-- sidebar collapse toggle (rail when collapsed) -->
+    <sc-if value="{{ !sidebarOpen }}" hint-placeholder-val="{{ false }}">
+      <div onClick="{{ toggleSidebar }}" style="width:18px;flex:none;display:flex;align-items:center;justify-content:center;background:#121417;border-right:1px solid #1e2227;cursor:pointer;writing-mode:vertical-rl;font-family:'IBM Plex Mono',monospace;font-size:9px;color:#4a515a;letter-spacing:1px;user-select:none" style-hover="color:#9aa3ad">SIDEBAR ▸</div>
+    </sc-if>
+
+    <!-- canvas + drawer column -->
+    <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+
+      <!-- canvas -->
+      <div ref="{{ canvasRef }}" onMouseDown="{{ startPan }}" onWheel="{{ onWheel }}" onDragOver="{{ onDragOver }}" onDrop="{{ onDrop }}" style="position:relative;flex:1;overflow:hidden;cursor:grab;user-select:none;background-color:#0e0f11;background-image:{{ gridImage }};background-size:{{ gridSize }};background-position:{{ gridPos }};outline:{{ dropOutline }};outline-offset:-3px">
+
+        <div style="position:absolute;left:0;top:0;transform-origin:0 0;transform:{{ worldTransform }}">
+          <svg width="2400" height="1600" style="position:absolute;left:0;top:0;overflow:visible;pointer-events:none">
+            <sc-for list="{{ wires }}" as="w" hint-placeholder-count="0">
+              <path d="{{ w.d }}" fill="none" stroke="{{ w.stroke }}" stroke-width="{{ w.width }}" stroke-dasharray="{{ w.dash }}" style="animation:{{ w.anim }};opacity:{{ w.opacity }}"></path>
+            </sc-for>
+          </svg>
+
+          <sc-for list="{{ nodes }}" as="n" hint-placeholder-count="20">
+            <div onMouseDown="{{ n.drag }}" onDoubleClick="{{ n.open }}" style="position:absolute;left:0;top:0;width:212px;border-radius:7px;overflow:hidden;box-sizing:border-box;cursor:default;transform:{{ n.transform }};background:{{ n.bg }};border:1px {{ n.bstyle }} {{ n.border }};box-shadow:{{ n.shadow }};opacity:{{ n.fade }}">
+              <div style="display:flex;align-items:center;gap:6px;padding:6px 8px;border-bottom:1px solid {{ n.headLine }};cursor:grab;background:{{ n.headBg }}">
+                <span style="width:7px;height:7px;border-radius:2px;flex:none;background:{{ n.hue }}"></span>
+                <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:{{ n.titleColor }}">{{ n.title }}</span>
+                <span style="margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:9px;color:#666e78;flex:none">{{ n.sub }}</span>
+              </div>
+              <div style="padding:5px 8px 7px">
+                <sc-for list="{{ n.rows }}" as="r" hint-placeholder-count="3">
+                  <div style="display:flex;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;line-height:15px">
+                    <span style="color:#666e78;flex:none">{{ r.k }}</span>
+                    <span style="margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:{{ r.c }}">{{ r.v }}</span>
+                  </div>
+                </sc-for>
+              </div>
+              <div style="position:absolute;left:-4px;top:11px;width:7px;height:7px;border-radius:50%;background:#0e0f11;border:1.5px solid {{ n.portIn }}"></div>
+              <div style="position:absolute;right:-4px;top:11px;width:7px;height:7px;border-radius:50%;background:#0e0f11;border:1.5px solid {{ n.portOut }}"></div>
+            </div>
+          </sc-for>
+        </div>
+
+        <sc-if value="{{ isEmpty }}" hint-placeholder-val="{{ true }}">
+          <div style="position:absolute;inset:0;display:grid;place-items:center;padding:20px">
+            <div style="width:min(520px,92%);padding:26px 26px 22px;border-radius:12px;background:#15171a;border:1px dashed #2f3740;text-align:center">
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:#666e78">PDF CORONER'S TABLE v1.0.0</div>
+              <div style="margin-top:10px;font-size:19px;font-weight:600">Build a PDF, layer by layer</div>
+              <div style="margin-top:7px;font-size:12px;line-height:19px;color:#9aa3ad">Authored from scratch in this tab — nothing is uploaded. The engine writes the object graph, the cross-reference and the trailer itself. Or load a specimen: one ordinary coroner's table, one carrying every action, script and attachment surface.</div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px">
+                <div onClick="{{ loadClean }}" style="padding:7px 14px;border-radius:6px;font-size:12px;font-weight:500;cursor:pointer;color:#0e0f11;background:{{ accent }}" style-hover="filter:brightness(1.1)">Specimen A — ordinary</div>
+                <div onClick="{{ loadLoaded }}" style="padding:7px 14px;border-radius:6px;border:1px solid #8f3338;background:#1d1618;font-size:12px;cursor:pointer;color:#f3c5c8" style-hover="filter:brightness(1.15)">Specimen B — loaded</div>
+              </div>
+              <div style="margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#4a515a">O open · R author · F fit · L layout · ? shortcuts</div>
+            </div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ hasGraph }}" hint-placeholder-val="{{ false }}">
+          <div style="position:absolute;top:12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:2px;padding:4px;border-radius:8px;background:#1b1e22;border:1px solid #2a2f36;box-shadow:0 8px 24px rgba(0,0,0,.55);font-family:'IBM Plex Mono',monospace;font-size:12px;color:#b9c0c8">
+            <div onClick="{{ focusInspector }}" style="padding:3px 8px;border-radius:5px;cursor:pointer" style-hover="background:#262b31">ⓘ</div>
+            <div onClick="{{ cycleAccent }}" style="padding:3px 8px;border-radius:5px;cursor:pointer;color:{{ accent }}" style-hover="background:#262b31">◉</div>
+            <div onClick="{{ toggleMinimap }}" style="padding:3px 8px;border-radius:5px;cursor:pointer" style-hover="background:#262b31">⤢</div>
+            <div style="width:1px;height:14px;background:#2a2f36;margin:0 3px"></div>
+            <div onClick="{{ run }}" style="padding:3px 10px;border-radius:5px;cursor:pointer;color:#0e0f11;background:{{ accent }}">▷</div>
+            <div onClick="{{ downloadAll }}" style="padding:3px 8px;border-radius:5px;cursor:pointer" style-hover="background:#262b31">⤓</div>
+          </div>
+
+          <div style="position:absolute;top:58px;left:12px;padding:8px 10px;border-radius:7px;background:rgba(18,20,23,.9);border:1px solid #23282e;white-space:nowrap">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.6px;color:#666e78;margin-bottom:6px">LAYERS</div>
+            <sc-for list="{{ legend }}" as="l" hint-placeholder-count="6">
+              <div onClick="{{ l.toggle }}" style="display:flex;align-items:center;gap:7px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;line-height:16px;cursor:pointer;color:{{ l.fg }}">
+                <span style="width:12px;height:0;flex:none;border-top:{{ l.swatch }}"></span>{{ l.label }}
+                <span style="margin-left:auto;padding-left:10px;color:#4a515a">{{ l.count }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ showMinimap }}" hint-placeholder-val="{{ false }}">
+          <div onClick="{{ onMinimap }}" style="position:absolute;right:12px;bottom:12px;width:184px;height:108px;border-radius:5px;background:#121417;border:1px solid #2a2f36;overflow:hidden;cursor:crosshair">
+            <sc-for list="{{ minimap }}" as="m" hint-placeholder-count="20">
+              <div style="position:absolute;border-radius:1px;left:{{ m.l }};top:{{ m.t }};width:{{ m.w }};height:{{ m.h }};background:{{ m.bg }}"></div>
+            </sc-for>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ busy }}" hint-placeholder-val="{{ false }}">
+          <div style="position:absolute;inset:0;display:grid;place-items:center;background:rgba(14,15,17,.72)">
+            <div style="display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:8px;background:#1b1e22;border:1px solid #2a2f36;font-family:'IBM Plex Mono',monospace;font-size:11px">
+              <span style="width:11px;height:11px;border-radius:50%;border:2px solid #2a2f36;border-top-color:{{ accent }};animation:spin .7s linear infinite"></span>{{ busyLabel }}
+            </div>
+          </div>
+        </sc-if>
+      </div>
+
+      <!-- BOTTOM DRAWER: resize handle + tabbed pane -->
+      <div onMouseDown="{{ startDrawerResize }}" onDblClick="{{ resetDrawerH }}" class="resize-handle-y" style="display:{{ drawerResizeDisplay }}"></div>
+
+      <div style="height:{{ drawerH }}px;flex:none;display:flex;flex-direction:column;background:#121417;border-top:1px solid #23282e;overflow:hidden">
+        <div data-tabstrip="1" style="display:flex;align-items:center;gap:2px;padding:0 10px;height:30px;flex:none;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;border-bottom:1px solid #1e2227">
+          <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+            <div onClick="{{ t.select }}" style="position:relative;display:flex;align-items:center;gap:5px;flex:none;white-space:nowrap;padding:7px 10px;font-size:11.5px;cursor:pointer;border-bottom:2px solid {{ t.mark }};color:{{ t.fg }}">
+              {{ t.label }}
+              <span style="flex:none;font-family:'IBM Plex Mono',monospace;font-size:9px;color:{{ t.badgeColor }}">{{ t.badge }}</span>
+              <sc-if value="{{ t.warn }}" hint-placeholder-val="{{ false }}">
+                <span style="width:5px;height:5px;border-radius:50%;flex:none;background:#e0a33e"></span>
+              </sc-if>
+            </div>
+          </sc-for>
+          <div style="flex:1;min-width:8px"></div>
+          <span style="flex:0 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:'IBM Plex Mono',monospace;font-size:10px;color:#666e78">{{ tabMeta }}</span>
+          <!-- collapse/expand toggle -->
+          <div onClick="{{ toggleDrawer }}" style="flex:none;margin-left:6px;padding:2px 7px;border-radius:4px;font-family:'IBM Plex Mono',monospace;font-size:10px;color:#666e78;cursor:pointer" style-hover="color:#b9c0c8">{{ drawerToggleGlyph }}</div>
+        </div>
+
+        <div style="flex:1;overflow:auto">
+
+          <sc-if value="{{ isFindings }}" hint-placeholder-val="{{ false }}">
+            <div>
+              <div style="display:grid;grid-template-columns:1.4fr 2.1fr 104px 118px;position:sticky;top:0;background:#181b1f;border-bottom:1px solid #23282e;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.4px;color:#666e78">
+                <div style="padding:6px 8px">check</div>
+                <div style="padding:6px 8px">observed</div>
+                <div style="padding:6px 8px">result</div>
+                <div style="padding:6px 8px">analyzer</div>
+              </div>
+              <sc-for list="{{ findings }}" as="k" hint-placeholder-count="9">
+                <div>
+                  <div onClick="{{ k.toggle }}" style="display:grid;grid-template-columns:1.4fr 2.1fr 104px 118px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;border-bottom:1px solid #181b1f;cursor:pointer;background:{{ k.bg }}" style-hover="background:#1b1e22">
+                    <div style="padding:5px 8px;color:#e7eaee">{{ k.caret }} {{ k.check }}</div>
+                    <div style="padding:5px 8px;color:#9aa3ad;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ k.observed }}</div>
+                    <div style="padding:5px 8px;color:{{ k.color }}">{{ k.result }}</div>
+                    <div style="padding:5px 8px;color:{{ k.implColor }}">{{ k.impl }}</div>
+                  </div>
+                  <sc-if value="{{ k.open }}" hint-placeholder-val="{{ false }}">
+                    <div style="padding:7px 10px 9px 26px;border-bottom:1px solid #181b1f;background:#15181c">
+                      <sc-for list="{{ k.evidence }}" as="ev" hint-placeholder-count="2">
+                        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;line-height:16px;color:#9aa3ad;word-break:break-all">{{ ev }}</div>
+                      </sc-for>
+                      <div style="margin-top:5px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#4a515a">{{ k.source }}</div>
+                    </div>
+                  </sc-if>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ isObjects }}" hint-placeholder-val="{{ false }}">
+            <div>
+              <div style="display:grid;grid-template-columns:64px 1.3fr 2.6fr 92px;position:sticky;top:0;background:#181b1f;border-bottom:1px solid #23282e;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.4px;color:#666e78">
+                <div style="padding:6px 8px">object</div>
+                <div style="padding:6px 8px">type</div>
+                <div style="padding:6px 8px">contents</div>
+                <div style="padding:6px 8px">size</div>
+              </div>
+              <sc-for list="{{ objects }}" as="o" hint-placeholder-count="12">
+                <div onClick="{{ o.select }}" style="display:grid;grid-template-columns:64px 1.3fr 2.6fr 92px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;border-bottom:1px solid #181b1f;cursor:pointer;background:{{ o.bg }}" style-hover="background:#1b1e22">
+                  <div style="padding:5px 8px;color:#666e78">{{ o.num }}</div>
+                  <div style="padding:5px 8px;color:{{ o.color }}">{{ o.type }}</div>
+                  <div style="padding:5px 8px;color:#9aa3ad;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ o.summary }}</div>
+                  <div style="padding:5px 8px;color:#666e78">{{ o.size }}</div>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ isStructure }}" hint-placeholder-val="{{ false }}">
+            <textarea class="editor-area" style="height:{{ structureH }}px;background:#0e0f11;color:#c7cdd4;" readOnly spellCheck="false" value="{{ structureTxt }}"></textarea>
+          </sc-if>
+
+          <sc-if value="{{ isOutput }}" hint-placeholder-val="{{ false }}">
+            <div>
+              <div style="display:flex;align-items:center;gap:8px;position:sticky;top:0;padding:6px 10px;background:#181b1f;border-bottom:1px solid #23282e;font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#666e78">
+                <span>{{ outDirLine }}</span>
+                <div style="flex:1;min-width:6px"></div>
+                <div onClick="{{ downloadAll }}" style="flex:none;padding:2px 9px;border-radius:4px;cursor:pointer;color:#0e0f11;background:{{ accent }}">Download output .zip</div>
+              </div>
+              <sc-for list="{{ outputs }}" as="o" hint-placeholder-count="7">
+                <div onClick="{{ o.view }}" style="display:flex;align-items:center;gap:10px;padding:5px 12px;border-bottom:1px solid #181b1f;font-family:'IBM Plex Mono',monospace;font-size:10.5px;cursor:pointer" style-hover="background:#1b1e22">
+                  <span style="color:#4a515a;flex:none">{{ o.glyph }}</span>
+                  <span style="color:#e7eaee;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ o.path }}</span>
+                  <span style="margin-left:auto;flex:none;color:{{ accent }}">{{ o.size }}</span>
+                  <span onClick="{{ o.download }}" style="flex:none;color:#9aa3ad;padding:0 4px" style-hover="color:#e7eaee">⤓</span>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ isLog }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:8px 14px">
+              <sc-for list="{{ logLines }}" as="l" hint-placeholder-count="12">
+                <div style="display:flex;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;line-height:17px">
+                  <span style="flex:none;width:68px;color:{{ l.lvlColor }}">{{ l.lvl }}</span>
+                  <span style="color:#c7cdd4;word-break:break-all">{{ l.msg }}</span>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ isErrors }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:12px 14px">
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:{{ errHeadColor }}">{{ errHead }}</div>
+              <div style="margin-top:9px;font-family:'IBM Plex Mono',monospace;font-size:10px;line-height:16px;color:#9aa3ad;white-space:pre-wrap;word-break:break-all">{{ errText }}</div>
+              <div style="margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.5px;color:#666e78">BLIND SPOTS — ABSENT ANALYZER, NOT AN ERROR</div>
+              <sc-for list="{{ blindSpots }}" as="b" hint-placeholder-count="3">
+                <div style="margin-top:7px;border:1px solid #2a2f36;border-radius:5px;overflow:hidden">
+                  <div style="display:flex;gap:10px;padding:6px 9px;background:#181b1f;font-family:'IBM Plex Mono',monospace;font-size:10.5px">
+                    <span style="color:{{ b.color }};flex:none">{{ b.fn }}</span>
+                    <span style="color:#9aa3ad;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ b.what }}</span>
+                    <span style="margin-left:auto;flex:none;color:#4a515a">{{ b.status }}</span>
+                  </div>
+                  <div style="padding:7px 9px;font-family:'IBM Plex Mono',monospace;font-size:10px;line-height:15px;color:#9aa3ad">{{ b.detail }}</div>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL resize handle -->
+    <div onMouseDown="{{ startPanelResize }}" onDblClick="{{ resetPanelW }}" class="resize-handle-x" style="display:{{ panelResizeDisplay }}"></div>
+
+    <!-- right panel collapse rail -->
+    <sc-if value="{{ !panelOpen }}" hint-placeholder-val="{{ false }}">
+      <div onClick="{{ togglePanel }}" style="width:18px;flex:none;display:flex;align-items:center;justify-content:center;background:#121417;border-left:1px solid #1e2227;cursor:pointer;writing-mode:vertical-rl;font-family:'IBM Plex Mono',monospace;font-size:9px;color:#4a515a;letter-spacing:1px;user-select:none" style-hover="color:#9aa3ad">◂ INSPECTOR</div>
+    </sc-if>
+
+    <!-- RIGHT PANEL -->
+    <div style="width:{{ panelW }}px;flex:none;display:{{ panelDisplay }};flex-direction:column;background:#121417;border-left:1px solid #1e2227;overflow:hidden;min-width:0">
+
+      <!-- inspector header + mode buttons -->
+      <div style="display:flex;align-items:center;gap:6px;padding:7px 10px 6px;border-bottom:1px solid #1e2227;flex:none">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.6px;color:#666e78;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0">{{ sel.kindLabel }}</span>
+        <div onClick="{{ togglePanel }}" style="flex:none;padding:1px 5px;border-radius:3px;font-family:'IBM Plex Mono',monospace;font-size:10px;color:#4a515a;cursor:pointer" style-hover="color:#9aa3ad">▸</div>
+      </div>
+
+      <!-- entry title + badges -->
+      <div style="padding:5px 12px 8px;border-bottom:1px solid #1e2227;flex:none">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:500;word-break:break-all;color:{{ sel.titleColor }}">{{ sel.title }}</div>
+        <div style="margin-top:3px;font-family:'IBM Plex Mono',monospace;font-size:10px;color:#9aa3ad">{{ sel.caption }}</div>
+        <div style="display:flex;gap:5px;margin-top:6px;flex-wrap:wrap">
+          <sc-for list="{{ sel.badges }}" as="b" hint-placeholder-count="2">
+            <span style="flex:none;white-space:nowrap;padding:2px 7px;border-radius:3px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;border:1px solid {{ b.bd }};color:{{ b.fg }}">{{ b.label }}</span>
+          </sc-for>
+        </div>
+        <!-- action buttons row — only when an entry is selected -->
+        <sc-if value="{{ sel.hasEntry }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;gap:6px;margin-top:8px">
+            <div onClick="{{ sel.openViewer }}" style="flex:1;padding:4px 8px;border-radius:4px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;cursor:pointer;text-align:center;border:1px solid {{ sel.viewerBd }};color:{{ sel.viewerFg }};background:{{ sel.viewerBg }}">Open in viewer</div>
+            <div onClick="{{ sel.openEditor }}" style="flex:1;padding:4px 8px;border-radius:4px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;cursor:pointer;text-align:center;border:1px solid {{ sel.editorBd }};color:{{ sel.editorFg }};background:{{ sel.editorBg }}">Edit{{ sel.dirtyMark }}</div>
+          </div>
+        </sc-if>
+        <sc-if value="{{ sel.hasOutput }}" hint-placeholder-val="{{ false }}">
+          <div style="margin-top:8px">
+            <div onClick="{{ sel.download }}" style="padding:4px 8px;border-radius:4px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;cursor:pointer;text-align:center;border:1px solid #2a2f36;color:#9aa3ad;background:#1b1e22" style-hover="border-color:#39414a">Download</div>
+          </div>
+        </sc-if>
+      </div>
+
+      <!-- right panel content area: inspect / view / edit modes -->
+
+      <!-- INSPECT mode: collapsible property panels -->
+      <sc-if value="{{ rightModeInspect }}" hint-placeholder-val="{{ true }}">
+        <div style="flex:1;overflow-y:auto">
+          <sc-for list="{{ panels }}" as="p" hint-placeholder-count="4">
+            <div style="border-bottom:1px solid #1e2227">
+              <div onClick="{{ p.toggle }}" style="display:flex;align-items:center;gap:7px;padding:10px 12px 7px;cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.6px;color:#666e78">
+                <span style="font-size:8px">{{ p.caret }}</span>{{ p.name }}
+                <span style="margin-left:auto;color:#4a515a">{{ p.count }}</span>
+              </div>
+              <sc-if value="{{ p.open }}" hint-placeholder-val="{{ true }}">
+                <div style="padding:0 12px 11px">
+                  <sc-for list="{{ p.rows }}" as="r" hint-placeholder-count="5">
+                    <div onClick="{{ r.click }}" style="display:flex;align-items:center;gap:10px;padding:3px 0;font-family:'IBM Plex Mono',monospace;font-size:10.5px;cursor:{{ r.cursor }}">
+                      <span style="flex:0 1 auto;min-width:0;overflow-wrap:anywhere;color:{{ r.kColor }}">{{ r.k }}</span>
+                      <span style="margin-left:auto;flex:1 1 52%;min-width:0;text-align:right;overflow-wrap:anywhere;color:{{ r.vColor }}">{{ r.v }}</span>
+                    </div>
+                  </sc-for>
+                  <sc-if value="{{ p.empty }}" hint-placeholder-val="{{ false }}">
+                    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#4a515a">{{ p.emptyLabel }}</div>
+                  </sc-if>
+                </div>
+              </sc-if>
+            </div>
+          </sc-for>
+        </div>
+      </sc-if>
+
+      <!-- VIEW mode: raw object viewer -->
+      <sc-if value="{{ rightModeView }}" hint-placeholder-val="{{ false }}">
+        <div style="flex:1;display:flex;flex-direction:column;overflow:hidden">
+          <div style="display:flex;align-items:center;gap:6px;flex:none;padding:5px 10px;background:#181b1f;border-bottom:1px solid #23282e;font-family:'IBM Plex Mono',monospace;font-size:10px">
+            <span style="color:#9aa3ad;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0">{{ viewer.meta }}</span>
+            <div onClick="{{ viewer.prev }}" style="flex:none;padding:2px 6px;border:1px solid #2a2f36;border-radius:3px;cursor:pointer" style-hover="border-color:#39414a">◂</div>
+            <div onClick="{{ viewer.next }}" style="flex:none;padding:2px 6px;border:1px solid #2a2f36;border-radius:3px;cursor:pointer" style-hover="border-color:#39414a">▸</div>
+            <div onClick="{{ viewer.download }}" style="flex:none;padding:2px 7px;border-radius:3px;cursor:pointer;color:#0e0f11;background:{{ accent }}">⤓</div>
+          </div>
+          <div style="flex:1;overflow:auto;padding:10px 14px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;line-height:16px;color:#c7cdd4;white-space:pre">{{ viewer.text }}</div>
+        </div>
+      </sc-if>
+    </div>
+  </div>
+
+  <!-- help overlay -->
+  <sc-if value="{{ help }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeHelp }}" style="position:fixed;inset:0;z-index:100;background:rgba(8,9,10,.78);display:grid;place-items:center;padding:20px">
+      <div onClick="{{ closeHelp }}" style="width:min(560px,94%);padding:22px 24px;border-radius:12px;background:#15171a;border:1px solid #2a2f36;font-family:'IBM Plex Sans',sans-serif">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:#666e78">PDF CORONER'S TABLE v1.0.0</div>
+        <div style="margin-top:10px;font-size:17px;font-weight:600">The anatomy of a PDF, layer by layer</div>
+        <div style="margin-top:10px;font-size:12px;line-height:19px;color:#9aa3ad">
+          A PDF has no ZIP and no XML. What it has instead is a chain of revisions, each
+          ending in a cross-reference table or stream, and behind that an object graph
+          of indirect objects. This app writes that structure itself — and reads it back
+          to report what it finds.
+        </div>
+        <div style="margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-family:'IBM Plex Mono',monospace;font-size:11px">
+          <sc-for list="{{ shortcuts }}" as="s" hint-placeholder-count="10">
+            <span style="color:#e7eaee">{{ s.key }}</span><span style="color:#9aa3ad">{{ s.what }}</span>
+          </sc-for>
+        </div>
+        <div style="margin-top:18px;text-align:right">
+          <div onClick="{{ closeHelp }}" style="display:inline-block;padding:6px 16px;border-radius:6px;font-size:12px;cursor:pointer;color:#0e0f11;background:{{ accent }}">Close</div>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- toast -->
+  <sc-if value="{{ toast }}" hint-placeholder-val="{{ false }}">
+    <div style="position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:90;padding:8px 16px;border-radius:7px;background:#1b1e22;border:1px solid #2a2f36;box-shadow:0 10px 30px rgba(0,0,0,.6);font-family:'IBM Plex Mono',monospace;font-size:11px;color:#e7eaee">{{ toast }}</div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;accentColor&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#4b9bff&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;#4b9bff&quot;,&quot;#3fbf8f&quot;,&quot;#e0a33e&quot;,&quot;#dfe4e9&quot;],&quot;section&quot;:&quot;Theme&quot;},&quot;gridStyle&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;dots&quot;,&quot;options&quot;:[&quot;dots&quot;,&quot;lines&quot;,&quot;none&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Canvas&quot;},&quot;wireStyle&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;bezier&quot;,&quot;options&quot;:[&quot;bezier&quot;,&quot;orthogonal&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Canvas&quot;},&quot;showMinimap&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Canvas&quot;}}">
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.fileRef = React.createRef();
+    this.filterRef = React.createRef();
+    this.canvasRef = React.createRef();
+    // Column x positions. Seven layers, one column each: the PDF's taxonomy
+    // reads left to right the way the ODT package's did.
+    this.CX = [40, 290, 540, 790, 1040, 1290, 1540];
+    this.state = {
+      engine: null, engineError: null,
+      fileName: null, filePath: null, fileBytes: null, result: null,
+      nodes: [], wires: [], sel: null,
+      pan: { x: 10, y: 10 }, zoom: 0.62,
+      tab: 'findings', sort: { col: 'i', dir: 1 },
+      reportOnly: false, verbose: false, deep: true,
+      filter: '', closed: {}, panelClosed: {}, openFinding: null,
+      menu: null, help: false, toast: null, busy: false, busyLabel: '',
+      viewerName: null, hideLayers: {}, minimap: false,
+      log: [], elapsed: 0, dropping: false, accentIdx: 0,
+      sidebarOpen: true, sidebarW: 232, panelOpen: true, panelW: 300,
+      drawerH: 232, drawerOpen: true, structureH: 460,
+      variant: 'clean',
+    };
+  }
+
+  componentDidMount() {
+    this._loadEngine();
+    this._keys = e => this.onKey(e);
+    this._click = e => { if (this.state.menu && !e.target.closest('[data-menu]')) this.setState({ menu: null }); };
+    window.addEventListener('keydown', this._keys);
+    window.addEventListener('mousedown', this._click, true);
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('keydown', this._keys);
+    window.removeEventListener('mousedown', this._click, true);
+    clearTimeout(this._toastT);
+  }
+
+  /* ------------------------------------------------------------- engine */
+
+  async _loadEngine() {
+    try {
+      const [engine, doc, content, reader, checks, specimen] = await Promise.all([
+        import('./pdf-engine.js'),
+        import('./pdf-doc.js'),
+        import('./pdf-content.js'),
+        import('./pdf-reader.js'),
+        import('./pdf-checks.js'),
+        import('./pdf-specimen.js'),
+      ]);
+      // PDF's /FlateDecode is zlib-framed deflate, so the browser's
+      // 'deflate' format is the right one — not 'deflate-raw'.
+      const zlibStream = async (bytes, mode) => {
+        const cs = new CompressionStream(mode);
+        const stream = new Blob([bytes]).stream().pipeThrough(cs);
+        return new Uint8Array(await new Response(stream).arrayBuffer());
+      };
+      engine.setCompressors(
+        bytes => zlibStream(bytes, 'deflate'),
+        bytes => zlibStream(bytes, 'deflate'),
+      );
+      this.setState({ engine, doc, content, reader, checks, specimen });
+    } catch (err) {
+      this.setState({ engineError: String(err.message || err) });
+    }
+  }
+
+  /* ------------------------------------------------------------ utilities */
+
+  toast(msg) {
+    clearTimeout(this._toastT);
+    this.setState({ toast: msg });
+    this._toastT = setTimeout(() => this.setState({ toast: null }), 2200);
+  }
+
+  fmt(n) { return Number(n || 0).toLocaleString('en-US'); }
+
+  bytes(n) {
+    if (n < 1024) return n + ' B';
+    if (n < 1024 * 1024) return (n / 1024).toFixed(1) + ' KB';
+    return (n / 1024 / 1024).toFixed(2) + ' MB';
+  }
+
+  /* ------------------------------------------------------------- the run */
+
+  /**
+   * The engine works in one direction: it writes a PDF. So "run" means
+   * author the document, then read the result back and dissect it. The
+   * dissection is the part the four checks run against.
+   *
+   * If a file has been opened, that file is dissected instead: the point of
+   * opening a PDF is to see what is inside it, not to look at the specimen
+   * again.
+   */
+  run = async () => {
+    const S = this.state;
+    if (!S.doc) { this.toast('engine still loading'); return; }
+    this.setState({ busy: true, busyLabel: 'building the object graph…', menu: null });
+    try {
+      const t0 = performance.now();
+      let bytes;
+      if (S.fileBytes) {
+        this.setState({ busy: true, busyLabel: 'reading the cross-reference back…' });
+        bytes = S.fileBytes;
+      } else {
+        bytes = (await S.specimen.buildSpecimenBytes({ variant: S.variant })).bytes;
+        this.setState({ busy: true, busyLabel: 'reading the cross-reference back…' });
+      }
+      const parsed = await S.reader.readPdf(bytes, {
+        inflate: async (b) => {
+          const cs = new DecompressionStream('deflate');
+          const stream = new Blob([b]).stream().pipeThrough(cs);
+          return new Uint8Array(await new Response(stream).arrayBuffer());
+        },
+      });
+      const res = S.checks.runChecks(parsed);
+      const elapsed = performance.now() - t0;
+
+      // The object inventory for the Objects tab. Named objectRows so it
+      // does not shadow the object's *count* in the result record.
+      const objectRows = [];
+      for (const n of parsed.allObjectNumbers()) {
+        const entry = parsed.xref.get(n);
+        let type = 'object';
+        let summary = '';
+        let size = '';
+        let color = '#9aa3ad';
+        let val;
+        try { val = parsed.get(n); } catch (e) { val = undefined; }
+        if (val && val.dict && val.dict.get) {
+          const t = val.dict.get('Type');
+          if (t && t.value) { type = '/' + t.value; color = '#4b9bff'; }
+          if (t && t.value === 'Page') color = '#3fbf8f';
+          if (t && t.value === 'Catalog') color = '#e0a33e';
+          if (t && t.value === 'Pages') color = '#e0a33e';
+          if (t && t.value === 'Font') color = '#9aa3ad';
+          if (t && t.value === 'ObjStm') color = '#8f6bd8';
+          if (t && t.value === 'XRef') color = '#8f6bd8';
+          size = this.bytes(val.bytes.length);
+          summary = this.describeStream(val);
+        } else if (val && val.map) {
+          const t = val.get('Type');
+          type = t && t.value ? '/' + t.value : 'dictionary';
+          color = t && t.value === 'Font' ? '#9aa3ad' : '#b9c0c8';
+          summary = this.describeDict(val);
+        }
+        objectRows.push({
+          num: n + ' 0', type, summary, size, color,
+          select: () => this.setState({ sel: 'o:' + n, rightMode: 'inspect' }),
+        });
+      }
+
+      const structureTxt = this.renderStructure(parsed, res, bytes);
+
+      this.setState({
+        busy: false, result: { ...res, parsed, bytes, objectRows }, objectRows,
+        structureTxt, elapsed,
+        nodes: [], wires: [],
+        sel: null,
+        tab: res.findings.some(f => f.result === 'flagged') ? 'findings' : 'findings',
+        pan: { x: 200, y: 150 }, zoom: 0.62,
+      });
+      this.buildGraph(res, parsed, bytes);
+      // Frame the whole anatomy: the graph is seven columns wide and the
+      // canvas is not, so an unframed graph starts mostly off-screen.
+      setTimeout(() => this.fit(), 60);
+      const flagged = res.findings.filter(f => f.result === 'flagged').length;
+      this.toast(`${res.objects} objects · ${res.pages} page(s) · ${flagged} finding(s) · ${Math.round(elapsed)} ms`);
+    } catch (err) {
+      this.setState({ busy: false, tab: 'errors', log: [['ERROR', String(err.message || err)]] });
+    }
+  };
+
+  describeDict(d) {
+    const parts = [];
+    for (const [k, v] of d.map) {
+      let s;
+      if (v && v.value !== undefined && v.constructor && v.constructor.name === 'Name') s = '/' + v.value;
+      else if (v && v.constructor && v.constructor.name === 'Ref') s = v.num + ' 0 R';
+      else if (v && v.text !== undefined) s = '(' + v.text.slice(0, 24) + ')';
+      else if (v && v.items) s = '[' + v.items.length + ' items]';
+      else if (v && v.value !== undefined) s = String(v.value);
+      else s = '{…}';
+      parts.push('/' + k + ' ' + s);
+      if (parts.length >= 4) break;
+    }
+    return parts.join('  ');
+  }
+
+  describeStream(s) {
+    const d = s.dict;
+    const t = d.get('Type');
+    if (t && t.value === 'ObjStm') {
+      return `${d.get('N') ? d.get('N').value : 0} object(s) packed`;
+    }
+    if (t && t.value === 'XRef') return 'cross-reference stream';
+    if (t && t.value === 'EmbeddedFile') return 'embedded file payload';
+    if (d.get('Width') && d.get('Height')) {
+      return `image ${d.get('Width').value}×${d.get('Height').value}`;
+    }
+    return 'stream';
+  }
+
+  /** The structure.txt analogue: the file's anatomy as text. */
+  renderStructure(parsed, res, bytes) {
+    const L = [];
+    const rule = (ch = '─') => L.push(ch.repeat(74));
+    L.push('PDF CORONER\'S TABLE — STRUCTURE');
+    L.push('');
+    L.push('FILE');
+    rule();
+    L.push(`bytes              ${bytes.length}`);
+    L.push(`pdf version        ${parsed.version}`);
+    L.push(`revisions          ${parsed.revisions.length}`);
+    L.push(`cross-reference    ${parsed.revisions.map(r => r.kind).join(', ')}`);
+    L.push(`objects            ${res.objects}`);
+    L.push(`pages              ${res.pages}`);
+    L.push(`encrypted          ${parsed.encrypted ? 'yes' : 'no'}`);
+    L.push('');
+    L.push('REVISIONS');
+    rule();
+    parsed.revisions.forEach((rev, i) => {
+      L.push(`[${i + 1}] ${rev.kind} at offset ${rev.offset}, ${rev.entries.size} entries`);
+      const t = rev.trailer;
+      if (t) {
+        for (const [k, v] of t.map) {
+          const s = v && v.constructor && v.constructor.name === 'Ref' ? v.num + ' 0 R'
+            : v && v.value !== undefined ? String(v.value) : '…';
+          L.push(`    /${k.padEnd(20)} ${s}`);
+        }
+      }
+    });
+    L.push('');
+    L.push('OBJECT GRAPH');
+    rule();
+    for (const n of parsed.allObjectNumbers()) {
+      const e = parsed.xref.get(n);
+      let val;
+      try { val = parsed.get(n); } catch (err) { val = undefined; }
+      const kind = e.type === 2 ? 'in object stream' : 'direct';
+      const desc = val && val.dict ? (val.dict.get('Type') ? '/' + val.dict.get('Type').value : 'stream')
+        : val && val.map ? (val.get('Type') ? '/' + val.get('Type').value : 'dictionary') : 'unresolved';
+      L.push(`${String(n).padStart(4)} 0 obj  ${kind.padEnd(18)} ${desc}`);
+    }
+    L.push('');
+    L.push('FINDINGS');
+    rule();
+    for (const f of res.findings) {
+      L.push(`${f.check.padEnd(16)} ${f.result.padEnd(8)} ${f.observed}`);
+      for (const ev of f.evidence) L.push(`    ${ev}`);
+    }
+    L.push('');
+    return L.join('\n');
+  }
+
+  /* --------------------------------------------------------------- graph */
+
+  buildGraph(res, parsed, bytes) {
+    const E = this.state.engine;
+    const CX = this.CX;
+    const nodes = [];
+    const wires = [];
+    const cursor = [0, 0, 0, 0, 0, 0, 0];
+    const TOP = [320, 20, 150, 20, 90, 20, 90];
+    const hOf = rows => 40 + rows * 15 + 7;
+
+    const add = (id, col, kind, state, title, sub, rows, detail, caption, badges, extra) => {
+      const y = TOP[col] + cursor[col];
+      cursor[col] += hOf(rows.length) + 26;
+      const n = {
+        id, col, kind, state, title, sub, caption, x: CX[col], y,
+        rows: rows.map(r => ({ k: r[0], v: r[1], c: r[2] || null })),
+        detail: detail.map(r => ({ k: r[0], v: r[1] })),
+        badges: badges || [], ...(extra || {}),
+      };
+      nodes.push(n);
+      return n;
+    };
+    const link = (a, b, t) => wires.push([a, b, t]);
+
+    const RED = '#e05561', OK = '#3fbf8f', WARN = '#e0a33e', DIM = '#666e78';
+
+    // --- column 0: the file itself ---
+    add('pdf', 0, 'source', res.findings.some(f => f.result === 'flagged') ? 'payload' : 'present',
+      this.state.fileName || 'coroners-table.pdf', '/PDF',
+      [['bytes', this.bytes(bytes.length)], ['version', parsed.version],
+       ['pages', String(res.pages)], ['objects', String(res.objects)]],
+      [['bytes', String(bytes.length)], ['pdf version', parsed.version],
+       ['revisions', String(parsed.revisions.length)],
+       ['cross-reference', parsed.revisions.map(r => r.kind).join(', ')],
+       ['objects', String(res.objects)], ['pages', String(res.pages)],
+       ['encrypted', parsed.encrypted ? 'yes' : 'no'],
+       ['findings', String(res.findings.filter(f => f.result === 'flagged').length) + ' flagged']],
+      'the file · one revision chain, one object graph',
+      res.findings.some(f => f.result === 'flagged') ? [['PAYLOAD SURFACE', RED]] : [['CLEAN', OK]],
+      { fileName: this.state.fileName });
+
+    // --- column 1: REVISIONS -> XREF ---
+    parsed.revisions.forEach((rev, i) => {
+      const id = 'r:' + i;
+      const isHybrid = rev.trailer && rev.trailer.get('XRefStm');
+      add(id, 1, 'entry', rev.kind === 'stream' ? 'present' : 'present',
+        `revision ${i + 1}`, '/' + rev.kind,
+        [['kind', rev.kind], ['entries', String(rev.entries.size)],
+         ['offset', String(rev.offset)]],
+        [['cross-reference', rev.kind], ['entries', String(rev.entries.size)],
+         ['offset', String(rev.offset)],
+         ['hybrid /XRefStm', isHybrid ? 'present' : 'no'],
+         ['/Prev', rev.trailer && rev.trailer.get('Prev') ? 'present' : 'no']],
+        'revision · the file grows by appending',
+        rev.kind === 'stream' ? [['XREF STREAM', '#8f6bd8']] : [['XREF TABLE', OK]]);
+      link('pdf', id, 'zip');
+    });
+
+    // --- column 2: OBJECT GRAPH ---
+    const objTypes = {};
+    for (const n of parsed.allObjectNumbers()) {
+      const e = parsed.xref.get(n);
+      let val;
+      try { val = parsed.get(n); } catch (err) { val = undefined; }
+      const t = val && val.dict && val.dict.get('Type');
+      const key = t && t.value ? t.value : (val && val.map ? 'dict' : 'unknown');
+      objTypes[key] = (objTypes[key] || 0) + 1;
+    }
+    add('og', 2, 'xml', 'present', 'object graph', '/indirect',
+      [['objects', String(res.objects)], ['types', String(Object.keys(objTypes).length)],
+       ['in streams', String([...parsed.xref.values()].filter(x => x.type === 2).length)]],
+      [['indirect objects', String(res.objects)],
+       ['generations', 'all 0'],
+       ['object streams', String([...parsed.xref.values()].filter(x => x.type === 2).length)],
+       ['by type', Object.entries(objTypes).map(([k, v]) => `${k}:${v}`).join(' ')]],
+      'the object graph · every object is a numbered indirect reference',
+      [['OBJECT GRAPH', '#4b9bff']]);
+    link('pdf', 'og', 'xml');
+
+    // --- column 3: CATALOG / PAGE TREE / PAGES ---
+    const cat = parsed.catalog();
+    const pages = parsed.pages();
+    const pagesNode = add('tree', 3, 'xml', 'present', 'page tree', '/Pages',
+      [['pages', String(pages.length)], ['root', cat && cat.get('Pages') ? cat.get('Pages').num + ' 0 R' : '—']],
+      [['type', '/Pages'], ['count', String(pages.length)],
+       ['root', cat && cat.get('Pages') ? cat.get('Pages').num + ' 0 R' : '—'],
+       ['catalog', cat ? '/Catalog' : '—']],
+      'catalog → pages → page', [['STRUCTURE', '#4b9bff']]);
+    link('og', 'tree', 'xml');
+
+    pages.forEach((p, i) => {
+      const id = 'pg:' + i;
+      const mb = p.get('MediaBox');
+      const dims = mb ? mb.items.map(x => Math.round(x.value)).join(' × ') : '—';
+      const annots = p.get('Annots');
+      const contents = p.get('Contents');
+      add(id, 3, 'xml', 'present', `page ${i + 1}`, '/Page',
+        [['media box', dims], ['contents', contents ? contents.num + ' 0 R' : '—'],
+         ['annots', annots ? String(annots.items.length) : '0']],
+        [['type', '/Page'], ['media box', dims],
+         ['contents', contents ? contents.num + ' 0 R' : '—'],
+         ['annotations', annots ? String(annots.items.length) : '0'],
+         ['resources', p.get('Resources') ? 'present' : 'none']],
+        'a page · its content stream and resources',
+        [['PAGE', '#4b9bff']]);
+      link('tree', id, 'xml');
+    });
+
+    // --- column 4: CONTENT STREAMS / FONTS / IMAGES ---
+    let fontCount = 0, imageCount = 0, streamCount = 0;
+    for (const n of parsed.allObjectNumbers()) {
+      const e = parsed.xref.get(n);
+      let val;
+      try { val = parsed.get(n); } catch (err) { val = undefined; }
+      if (val && val.dict) {
+        const t = val.dict.get('Type');
+        if (t && t.value === 'Font') fontCount++;
+        else if (t && t.value === 'XObject') imageCount++;
+        else if (!t) streamCount++;
+      }
+    }
+    add('res', 4, 'xml', 'present', 'resources', '/Font /XObject',
+      [['fonts', String(fontCount)], ['images', String(imageCount)],
+       ['streams', String(streamCount)]],
+      [['fonts', String(fontCount)], ['images', String(imageCount)],
+       ['streams', String(streamCount)],
+       ['standard 14', 'no font program needed']],
+      'content streams, fonts and images',
+      [['CONTENT', '#4b9bff']]);
+    link('tree', 'res', 'xml');
+
+    // --- column 5: ACTIONS / SCRIPT SURFACES / EMBEDDED FILES ---
+    const acts = res.actions || [];
+    const external = acts.filter(a => ['URI', 'GoToR', 'Launch', 'SubmitForm', 'ImportData'].includes(a.kind));
+    add('act', 5, 'xml', external.length ? 'payload' : 'present', 'actions', '/A',
+      [['total', String(acts.length)], ['external', String(external.length), external.length ? RED : null]],
+      [['total', String(acts.length)],
+       ['kinds', [...new Set(acts.map(a => a.kind))].join(' ') || 'none'],
+       ['external', String(external.length)],
+       ['surfaces', '/OpenAction, /AA, annotation /A, field /A']],
+      'actions · what the document can make the reader do',
+      external.length ? [['PAYLOAD SURFACE', RED]] : [['NONE FOUND', DIM]]);
+    link('og', 'act', external.length ? 'href' : 'xml');
+
+    const scripts = res.scriptSurfaces || [];
+    add('scr', 5, 'xml', scripts.length ? 'payload' : 'present', 'script surfaces', '/JS',
+      [['surfaces', String(scripts.length), scripts.length ? RED : null]],
+      [['surfaces', String(scripts.length)],
+       ['kinds', [...new Set(scripts.map(s => s.kind))].join(' ') || 'none'],
+       ['surfaces', 'doc JS tree, /OpenAction, /AA on catalog, page, field'],
+       ['xfa', 'not detected']],
+      'script surfaces · JavaScript that runs on open',
+      scripts.length ? [['PAYLOAD SURFACE', RED]] : [['NONE FOUND', DIM]]);
+    link('og', 'scr', scripts.length ? 'href' : 'xml');
+
+    const emb = res.embedded || [];
+    add('emb', 5, 'xml', emb.length ? 'payload' : 'present', 'embedded files', '/EF',
+      [['files', String(emb.length), emb.length ? RED : null],
+       ['bytes', String(emb.reduce((a, e) => a + e.bytes, 0))]],
+      [['files', String(emb.length)],
+       ['names', emb.map(e => e.filename).join(' ') || 'none'],
+       ['bytes', String(emb.reduce((a, e) => a + e.bytes, 0))],
+       ['surfaces', '/Names /EmbeddedFiles, /AF']],
+      'attachments carried inside the file',
+      emb.length ? [['PAYLOAD SURFACE', RED]] : [['NONE FOUND', DIM]]);
+    link('og', 'emb', emb.length ? 'href' : 'xml');
+
+    // --- column 6: the checks ---
+    for (const f of res.findings) {
+      const id = 'chk:' + f.check;
+      const flagged = f.result === 'flagged';
+      add(id, 6, 'analyzer', flagged ? 'payload' : (f.result === 'clean' ? 'present' : 'gap'),
+        f.check, 'fn',
+        [['result', f.result, flagged ? RED : (f.result === 'clean' ? OK : WARN)],
+         ['evidence', String(f.evidence.length)]],
+        [['observed', f.observed], ['result', f.result], ['analyzer', f.analyzer],
+         ...f.evidence.slice(0, 4).map(e => ['· ' + e, ''])],
+        f.source,
+        flagged ? [['FLAGGED', RED]] : (f.result === 'clean' ? [['CLEAN', OK]] : [['PARTIAL', WARN]]));
+      link('pdf', id, 'fn');
+    }
+
+    const ids = new Set(nodes.map(n => n.id));
+    this.setState({ nodes, wires: wires.filter(([a, b]) => ids.has(a) && ids.has(b)) });
+  }
+
+  /* --------------------------------------------------------- interactions */
+
+  select = id => () => this.setState({ sel: id });
+
+  reveal = id => () => {
+    const n = this.state.nodes.find(k => k.id === id);
+    if (!n) return this.setState({ sel: id });
+    this.setState(s => ({ sel: id, pan: { x: 340 - n.x * s.zoom, y: 150 - n.y * s.zoom } }));
+  };
+
+  openEntry = id => () => {
+    const n = this.state.nodes.find(k => k.id === id);
+    if (!n) return this.setState({ sel: id });
+    this.setState({ sel: id, rightMode: 'inspect' });
+  };
+
+  openEditorForEntry = id => () => {
+    const n = this.state.nodes.find(k => k.id === id);
+    if (!n) return this.setState({ sel: id });
+    this.setState({ sel: id, rightMode: 'view' });
+  };
+
+  openFile = () => { this.setState({ menu: null }); if (this.fileRef.current) this.fileRef.current.click(); };
+
+  onPick = e => {
+    const f = e.target.files && e.target.files[0];
+    if (!f) return;
+    const r = new FileReader();
+    r.onload = () => {
+      const buf = r.result;
+      const bytes = new Uint8Array(buf);
+      this.setState({
+        fileName: f.name, filePath: f.path || f.name, fileBytes: bytes,
+        menu: null, variant: 'loaded',
+      }, () => this.run());
+    };
+    r.readAsArrayBuffer(f);
+  };
+
+  loadSample = variant => () => {
+    // Authoring a specimen replaces whatever file was open: the file bytes
+    // are what the dissection reads, and they must not be the old ones.
+    this.setState({
+      menu: null, fileBytes: null,
+      fileName: variant === 'loaded' ? 'coroners-table-loaded.pdf' : 'coroners-table.pdf',
+      variant,
+    }, () => this.run());
+  };
+
+  /** Discard any open file and author the specimen from scratch. */
+  authorFresh = () => {
+    this.setState({ menu: null, fileBytes: null }, () => this.run());
+  };
+
+  closeFile = () => this.setState({
+    fileName: null, filePath: null, fileBytes: null, result: null,
+    nodes: [], wires: [], sel: null, log: [], tab: 'findings', menu: null,
+  });
+
+  onDragOver = e => { e.preventDefault(); this.setState({ dropping: true }); };
+  onDrop = e => {
+    e.preventDefault();
+    this.setState({ dropping: false });
+    const f = e.dataTransfer.files && e.dataTransfer.files[0];
+    if (!f) return;
+    const r = new FileReader();
+    r.onload = () => {
+      this.setState({
+        fileName: f.name, filePath: f.path || f.name,
+        fileBytes: new Uint8Array(r.result), variant: 'loaded',
+      }, () => this.run());
+    };
+    r.readAsArrayBuffer(f);
+  };
+
+  toggleFlag = key => {
+    this.setState(s => ({ [key]: !s[key], menu: null }), () => { if (this.state.result) this.run(); });
+  };
+
+  onFilter = e => {
+    const v = e.target.value;
+    this.setState({ filter: v });
+  };
+
+  onKey = e => {
+    if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) {
+      if (e.key === 'Escape') e.target.blur();
+      return;
+    }
+    const k = e.key.toLowerCase();
+    const map = {
+      o: () => this.openFile(),
+      r: () => this.run(),
+      f: () => this.fit(),
+      l: () => this.relayout(),
+      m: () => this.setState(s => ({ minimap: !s.minimap })),
+      '?': () => this.setState({ help: true }),
+      escape: () => this.setState({ help: false, menu: null }),
+    };
+    if (map[k]) { map[k](); e.preventDefault(); return; }
+    if (/^[1-6]$/.test(k)) {
+      const keys = ['findings', 'objects', 'structure', 'output', 'log', 'errors'];
+      this.setState({ tab: keys[+k - 1] });
+      e.preventDefault();
+    }
+    if (k === '/') { e.preventDefault(); if (this.filterRef.current) this.filterRef.current.focus(); }
+  };
+
+  fit = () => {
+    const ns = this.state.nodes;
+    if (!ns.length) return;
+    const minX = Math.min(...ns.map(n => n.x));
+    const maxX = Math.max(...ns.map(n => n.x + 212));
+    const minY = Math.min(...ns.map(n => n.y));
+    const maxY = Math.max(...ns.map(n => n.y + 110));
+    // Measure the canvas rather than guessing: the graph is seven columns
+    // wide and the canvas is whatever the window leaves over.
+    const box = this.canvasRef.current ? this.canvasRef.current.getBoundingClientRect() : null;
+    const cw = box && box.width > 100 ? box.width : 1200;
+    const ch = box && box.height > 100 ? box.height : 700;
+    const pad = 24;
+    const top = 56;        // clear the floating toolbar
+    const z = Math.max(0.3, Math.min(1,
+      Math.min((cw - pad * 2) / (maxX - minX), (ch - pad - top) / (maxY - minY))));
+    this.setState({
+      zoom: +z.toFixed(3),
+      pan: {
+        x: pad - minX * z + (cw - pad * 2 - (maxX - minX) * z) / 2,
+        y: top - minY * z,
+      },
+    });
+  };
+
+  relayout = () => {
+    this.setState(s => {
+      const nodes = s.nodes.map(n => ({ ...n }));
+      return { nodes, pan: { x: 40, y: 20 }, zoom: 0.62 };
+    });
+  };
+
+  zoomIn = () => this.setState(s => ({ zoom: Math.min(1.6, +(s.zoom * 1.2).toFixed(3)) }));
+  zoomOut = () => this.setState(s => ({ zoom: Math.max(0.15, +(s.zoom / 1.2).toFixed(3)) }));
+
+  cycleAccent = () => this.setState(s => ({ accentIdx: (s.accentIdx + 1) % 4 }));
+
+  toggleMinimap = () => this.setState(s => ({ minimap: !s.minimap }));
+
+  toggleSidebar = () => this.setState(s => ({ sidebarOpen: !s.sidebarOpen }));
+  togglePanel = () => this.setState(s => ({ panelOpen: !s.panelOpen }));
+  toggleDrawer = () => this.setState(s => ({ drawerOpen: !s.drawerOpen, drawerH: s.drawerOpen ? 30 : 232 }));
+
+  focusInspector = () => this.setState(s => ({ panelOpen: true, panelW: s.panelOpen ? s.panelW : 300 }));
+
+  startSidebarResize = e => {
+    e.preventDefault();
+    const startX = e.clientX, startW = this.state.sidebarW;
+    const mv = ev => this.setState({ sidebarW: Math.max(170, Math.min(460, startW + ev.clientX - startX)) });
+    const up = () => { window.removeEventListener('mousemove', mv); window.removeEventListener('mouseup', up); };
+    window.addEventListener('mousemove', mv); window.addEventListener('mouseup', up);
+  };
+  resetSidebarW = () => this.setState({ sidebarW: 232 });
+
+  startPanelResize = e => {
+    e.preventDefault();
+    const startX = e.clientX, startW = this.state.panelW;
+    const mv = ev => this.setState({ panelW: Math.max(210, Math.min(560, startW - (ev.clientX - startX))) });
+    const up = () => { window.removeEventListener('mousemove', mv); window.removeEventListener('mouseup', up); };
+    window.addEventListener('mousemove', mv); window.addEventListener('mouseup', up);
+  };
+  resetPanelW = () => this.setState({ panelW: 300 });
+
+  startDrawerResize = e => {
+    e.preventDefault();
+    const startY = e.clientY, startH = this.state.drawerH;
+    const mv = ev => this.setState({ drawerH: Math.max(60, Math.min(760, startH - (ev.clientY - startY))) });
+    const up = () => { window.removeEventListener('mousemove', mv); window.removeEventListener('mouseup', up); };
+    window.addEventListener('mousemove', mv); window.addEventListener('mouseup', up);
+  };
+  resetDrawerH = () => this.setState({ drawerH: 232 });
+
+  startPan = e => {
+    if (e.button !== 0) return;
+    if (e.target.closest && e.target.closest('input, textarea, select, [contenteditable]')) return;
+    e.preventDefault();
+    const sx = e.clientX, sy = e.clientY, p = this.state.pan;
+    const mv = ev => {
+      if (ev.buttons === 0) return up();
+      this.setState({ pan: { x: p.x + (ev.clientX - sx), y: p.y + (ev.clientY - sy) } });
+    };
+    const up = () => { window.removeEventListener('mousemove', mv); window.removeEventListener('mouseup', up); };
+    window.addEventListener('mousemove', mv); window.addEventListener('mouseup', up);
+  };
+
+  onWheel = e => {
+    e.preventDefault();
+    const box = e.currentTarget.getBoundingClientRect();
+    const mx = e.clientX - box.left, my = e.clientY - box.top;
+    this.setState(s => {
+      const k = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+      const z = Math.max(0.15, Math.min(1.8, +(s.zoom * k).toFixed(3)));
+      return { zoom: z, pan: { x: mx - (mx - s.pan.x) * k, y: my - (my - s.pan.y) * k } };
+    });
+  };
+
+  onMinimap = e => {
+    const box = e.currentTarget.getBoundingClientRect();
+    const mx = (e.clientX - box.left) / 0.075, my = (e.clientY - box.top) / 0.075;
+    this.setState(s => ({ pan: { x: 300 - mx * s.zoom, y: 200 - my * s.zoom } }));
+  };
+
+  drag = id => e => {
+    e.stopPropagation();
+    if (e.button !== 0) return;
+    e.preventDefault();
+    const n = this.state.nodes.find(k => k.id === id);
+    if (!n) return;
+    const sx = e.clientX, sy = e.clientY, ox = n.x, oy = n.y, z = this.state.zoom;
+    const mv = ev => {
+      if (ev.buttons === 0) return up();
+      const dx = (ev.clientX - sx) / z, dy = (ev.clientY - sy) / z;
+      this.setState(s => ({ nodes: s.nodes.map(k => k.id === id ? { ...k, x: ox + dx, y: oy + dy } : k) }));
+    };
+    const up = () => { window.removeEventListener('mousemove', mv); window.removeEventListener('mouseup', up); };
+    window.addEventListener('mousemove', mv); window.addEventListener('mouseup', up);
+    this.setState({ sel: id });
+  };
+
+  closeHelp = () => this.setState({ help: false });
+
+  downloadAll = () => {
+    const S = this.state;
+    if (!S.result || !S.result.bytes) { this.toast('nothing to download yet'); return; }
+    const blob = new Blob([S.result.bytes], { type: 'application/pdf' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = S.fileName || 'coroners-table.pdf';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    this.toast('saved ' + a.download);
+  };
+
+  /* ------------------------------------------------------------ rendering */
+
+  renderVals() {
+    const ACCENTS = ['#4b9bff', '#3fbf8f', '#e0a33e', '#dfe4e9'];
+    const acc = this.props.accentColor || ACCENTS[this.state.accentIdx] || '#4b9bff';
+    const grid = this.props.gridStyle || 'dots';
+    const ortho = (this.props.wireStyle || 'bezier') === 'orthogonal';
+    const RED = '#e05561', REDBD = '#8f3338', WARN = '#e0a33e', OK = '#3fbf8f', DIM = '#666e78';
+    const S = this.state;
+    const R = S.result;
+    const ready = !!(R && R.parsed);
+    const f = S.filter.trim().toLowerCase();
+
+    const skin = {
+      present: { bg: '#1a1d21', head: '#21252a', line: '#2a2f36', bd: '#2a2f36', bs: 'solid', fade: 1, title: '#e7eaee', row: '#c7cdd4' },
+      absent: { bg: '#141619', head: '#181b1f', line: '#20242a', bd: '#262c33', bs: 'dashed', fade: 0.72, title: '#9aa3ad', row: '#8a929b' },
+      payload: { bg: '#1d1618', head: '#241a1d', line: '#3a2225', bd: REDBD, bs: 'solid', fade: 1, title: '#f3c5c8', row: '#d9b4b7' },
+      payloadAbsent: { bg: '#141619', head: '#181b1f', line: '#20242a', bd: '#262c33', bs: 'dashed', fade: 0.72, title: '#9aa3ad', row: '#8a929b' },
+      gap: { bg: '#1c1915', head: '#231f18', line: '#3a3122', bd: '#7a5a22', bs: 'solid', fade: 1, title: '#f0dcb4', row: '#cbbda0' },
+      planned: { bg: '#131619', head: '#171b20', line: '#1f252b', bd: '#2f3740', bs: 'dashed', fade: 0.85, title: '#b9c0c8', row: '#9aa3ad' },
+    };
+    const isPay = n => n.state === 'payload';
+    const hue = { source: OK, entry: '#9aa3ad', xml: acc, analyzer: acc, writer: acc, output: OK, planned: acc };
+    const kindLabel = {
+      source: 'PDF FILE', entry: 'REVISION · XREF', xml: 'OBJECT GRAPH NODE',
+      analyzer: 'CHECK', writer: 'STAGE', output: 'ARTIFACT', planned: 'PLANNED',
+    };
+
+    const layerOf = n => isPay(n) ? 'payload'
+      : ((n.state === 'absent' || n.state === 'payloadAbsent') ? 'absent'
+        : (n.kind === 'xml' ? 'xml' : (n.state === 'gap' ? 'gap' : (n.state === 'planned' ? 'planned' : 'zip'))));
+    const visible = S.nodes.filter(n => !S.hideLayers[layerOf(n)]);
+    const byId = {};
+    S.nodes.forEach(n => { byId[n.id] = n; });
+    const sel = byId[S.sel] || visible[0] || null;
+
+    const nodesView = visible.map(n => {
+      const sk = skin[n.state] || skin.present;
+      const on = n.id === S.sel;
+      const pay = isPay(n);
+      const dim = f && !n.title.toLowerCase().includes(f);
+      const edge = pay ? REDBD : (n.state === 'gap' ? '#7a5a22' : acc);
+      return {
+        id: n.id, title: n.title, sub: n.sub,
+        rows: n.rows.map(r => ({ k: r.k, v: r.v, c: r.c || sk.row })),
+        transform: `translate(${Math.round(n.x)}px,${Math.round(n.y)}px)`,
+        bg: sk.bg, headBg: sk.head, headLine: sk.line, bstyle: sk.bs,
+        border: on ? (pay ? RED : acc) : sk.bd,
+        shadow: on ? `0 0 0 1px ${pay ? RED : acc}, 0 12px 32px rgba(0,0,0,.6)` : '0 6px 18px rgba(0,0,0,.45)',
+        fade: dim ? 0.28 : sk.fade,
+        titleColor: pay ? sk.title : (on ? '#ffffff' : sk.title),
+        hue: pay ? RED : (n.state === 'gap' ? WARN : hue[n.kind]),
+        portIn: n.kind === 'source' ? '#2a2f36' : edge,
+        portOut: n.kind === 'output' || n.state === 'planned' ? '#2a2f36' : edge,
+        drag: this.drag(n.id), open: this.openEntry(n.id),
+      };
+    });
+
+    const path = (a, b) => {
+      const x1 = a.x + 212, y1 = a.y + 11.5, x2 = b.x, y2 = b.y + 11.5;
+      if (x2 < x1) {
+        const mx = x1 + 44;
+        return `M${x1} ${y1}H${mx}V${y2 - 24}H${x2 - 44}V${y2}H${x2}`;
+      }
+      if (ortho) { const mx = (x1 + x2) / 2; return `M${x1} ${y1}H${mx}V${y2}H${x2}`; }
+      const dx = Math.max(48, (x2 - x1) * 0.45);
+      return `M${x1} ${y1}C${x1 + dx} ${y1},${x2 - dx} ${y2},${x2} ${y2}`;
+    };
+    const wstyle = {
+      zip: { c: '#39414a', w: 1.3, d: 'none', o: 0.95 }, xml: { c: acc, w: 1.5, d: 'none', o: 0.9 },
+      fn: { c: '#323a43', w: 1.2, d: 'none', o: 0.9 }, href: { c: REDBD, w: 1.4, d: '5 4', o: 1 },
+      gap: { c: '#7a5a22', w: 1.3, d: '5 4', o: 0.95 }, absent: { c: '#242a30', w: 1.1, d: '3 5', o: 0.7 },
+      planned: { c: '#2f3740', w: 1.1, d: '2 5', o: 0.8 },
+    };
+    const vis = new Set(visible.map(n => n.id));
+    const wires = S.wires.filter(([a, b]) => vis.has(a) && vis.has(b)).map(([a, b, t]) => {
+      const st = wstyle[t] || wstyle.fn;
+      const touches = a === S.sel || b === S.sel;
+      return {
+        d: path(byId[a], byId[b]),
+        stroke: touches ? (t === 'href' ? RED : acc) : st.c,
+        width: touches ? st.w + 0.6 : st.w,
+        dash: S.busy && t !== 'href' ? '7 7' : st.d,
+        anim: S.busy && t !== 'href' ? 'dashflow .5s linear infinite' : 'none',
+        opacity: touches ? 1 : st.o,
+      };
+    });
+
+    /* --- the sidebar groups: the layers of a PDF --- */
+    const layerDefs = [
+      { key: 'file', name: 'REVISIONS → XREF', match: n => n.kind === 'source' || n.kind === 'entry' },
+      { key: 'graph', name: 'OBJECT GRAPH', match: n => n.kind === 'xml' && n.id === 'og' },
+      { key: 'struct', name: 'CATALOG / PAGE TREE', match: n => (n.kind === 'xml' && (n.id === 'tree' || n.id.startsWith('pg:'))) },
+      { key: 'res', name: 'CONTENT / FONTS / IMAGES', match: n => n.id === 'res' },
+      { key: 'surface', name: 'ACTIONS / SCRIPTS / FILES', match: n => ['act', 'scr', 'emb'].includes(n.id) },
+      { key: 'checks', name: 'CHECKS', match: n => n.kind === 'analyzer' },
+    ];
+    const groups = [];
+    for (const def of layerDefs) {
+      const items = S.nodes.filter(def.match).map(n => {
+        const on = n.id === S.sel;
+        const pay = isPay(n);
+        return {
+          label: n.title, meta: n.sub, id: n.id,
+          select: this.select(n.id), open: this.reveal(n.id),
+          mark: on ? acc : 'transparent',
+          bg: on ? '#172029' : 'transparent',
+          fg: pay ? '#f3c5c8' : (on ? '#e7eaee' : '#9aa3ad'),
+          metaColor: pay ? RED : DIM,
+        };
+      });
+      groups.push({
+        name: def.name, count: String(items.length), items,
+        caret: S.closed[def.key] ? '▸' : '▾',
+        toggle: () => this.setState(s => ({ closed: { ...s.closed, [def.key]: !s.closed[def.key] } })),
+      });
+    }
+
+    /* --- the findings table --- */
+    const findings = (R && R.findings ? R.findings : []).map(k => ({
+      check: k.check, observed: k.observed, result: k.result, impl: k.analyzer,
+      caret: S.openFinding === k.check ? '▾' : '▸',
+      open: S.openFinding === k.check,
+      bg: S.openFinding === k.check ? '#15181c' : 'transparent',
+      color: k.result === 'flagged' ? RED : (k.result === 'clean' ? OK : WARN),
+      implColor: k.analyzer === 'implemented' ? OK : WARN,
+      evidence: k.evidence, source: k.source,
+      toggle: () => this.setState(s => ({ openFinding: s.openFinding === k.check ? null : k.check })),
+    }));
+
+    /* --- the objects table --- */
+    const objects = (R && R.objectRows ? R.objectRows : []).map(o => ({
+      ...o, bg: 'transparent',
+    }));
+
+    /* --- the inspector panels --- */
+    const panels = [];
+    if (sel) {
+      const detailRows = (sel.detail || []).map(r => ({
+        k: r.k, v: String(r.v),
+        kColor: '#9aa3ad', vColor: '#e7eaee', cursor: 'default', click: () => {},
+      }));
+      panels.push({
+        name: sel.kindLabel || 'NODE', count: String(detailRows.length),
+        caret: S.panelClosed[sel.id] ? '▸' : '▾',
+        open: !S.panelClosed[sel.id],
+        rows: detailRows, empty: detailRows.length === 0, emptyLabel: 'no properties',
+        toggle: () => this.setState(s => ({ panelClosed: { ...s.panelClosed, [sel.id]: !s.panelClosed[sel.id] } })),
+      });
+      if (R && R.parsed) {
+        const parsed = R.parsed;
+        const cat = parsed.catalog();
+        const trailerRows = [];
+        for (const [k, v] of parsed.trailer.map) {
+          const s = v && v.constructor && v.constructor.name === 'Ref' ? v.num + ' 0 R'
+            : v && v.value !== undefined ? String(v.value) : '…';
+          trailerRows.push({ k: '/' + k, v: s, kColor: '#9aa3ad', vColor: '#c7cdd4', cursor: 'default', click: () => {} });
+        }
+        panels.push({
+          name: 'TRAILER', count: String(trailerRows.length),
+          caret: S.panelClosed.trailer ? '▸' : '▾',
+          open: !S.panelClosed.trailer,
+          rows: trailerRows, empty: trailerRows.length === 0, emptyLabel: 'no trailer',
+          toggle: () => this.setState(s => ({ panelClosed: { ...s.panelClosed, trailer: !s.panelClosed.trailer } })),
+        });
+        const checkRows = (R.findings || []).map(f => ({
+          k: f.check, v: f.result,
+          kColor: '#9aa3ad', vColor: f.result === 'flagged' ? RED : (f.result === 'clean' ? OK : WARN),
+          cursor: 'pointer', click: () => this.setState({ tab: 'findings', openFinding: f.check }),
+        }));
+        panels.push({
+          name: 'CHECKS', count: String(checkRows.length),
+          caret: S.panelClosed.checks ? '▸' : '▾',
+          open: !S.panelClosed.checks,
+          rows: checkRows, empty: false, emptyLabel: '',
+          toggle: () => this.setState(s => ({ panelClosed: { ...s.panelClosed, checks: !s.panelClosed.checks } })),
+        });
+      }
+    }
+
+    /* --- menus --- */
+    const menus = [
+      {
+        name: 'File', open: S.menu === 'File', toggle: () => this.setState(s => ({ menu: s.menu === 'File' ? null : 'File' })),
+        items: [
+          { label: 'Open .pdf…', hint: 'O', check: '', action: () => this.openFile(), fg: '#e7eaee', sep: 'transparent', h: 26 },
+          { label: 'Author coroners table', hint: 'R', check: '', action: () => this.authorFresh(), fg: '#e7eaee', sep: 'transparent', h: 26 },
+          { label: 'Specimen A — ordinary', hint: '', check: '', action: () => this.loadSample('clean')(), fg: '#e7eaee', sep: 'transparent', h: 26 },
+          { label: 'Specimen B — loaded', hint: '', check: '', action: () => this.loadSample('loaded')(), fg: '#f3c5c8', sep: 'transparent', h: 26 },
+          { label: 'Download .pdf', hint: '⤓', check: '', action: () => this.downloadAll(), fg: '#e7eaee', sep: '#23282e', h: 26 },
+          { label: 'Close file', hint: '', check: '', action: () => this.closeFile(), fg: '#9aa3ad', sep: 'transparent', h: 26 },
+        ],
+      },
+      {
+        name: 'Author', open: S.menu === 'Author', toggle: () => this.setState(s => ({ menu: s.menu === 'Author' ? null : 'Author' })),
+        items: [
+          { label: 'Cross-reference: table', hint: '', check: S.deep ? '●' : '', action: () => {}, fg: '#e7eaee', sep: 'transparent', h: 26 },
+          { label: 'Object streams', hint: '', check: '', action: () => {}, fg: '#666e78', sep: 'transparent', h: 26 },
+          { label: 'Compress streams', hint: '', check: '●', action: () => {}, fg: '#e7eaee', sep: 'transparent', h: 26 },
+          { label: 'Pin the creation date', hint: '', check: '●', action: () => {}, fg: '#e7eaee', sep: 'transparent', h: 26 },
+        ],
+      },
+      {
+        name: 'Layers', open: S.menu === 'Layers', toggle: () => this.setState(s => ({ menu: s.menu === 'Layers' ? null : 'Layers' })),
+        items: [
+          { label: 'Show every layer', hint: '', check: '', action: () => this.setState({ hideLayers: {} }), fg: '#e7eaee', sep: 'transparent', h: 26 },
+          { label: 'Hide payload surfaces', hint: '', check: '', action: () => this.setState({ hideLayers: { payload: true } }), fg: '#9aa3ad', sep: 'transparent', h: 26 },
+          { label: 'Hide the object graph', hint: '', check: '', action: () => this.setState({ hideLayers: { xml: true } }), fg: '#9aa3ad', sep: 'transparent', h: 26 },
+        ],
+      },
+      {
+        name: 'Export', open: S.menu === 'Export', toggle: () => this.setState(s => ({ menu: s.menu === 'Export' ? null : 'Export' })),
+        items: [
+          { label: 'Download the .pdf', hint: '⤓', check: '', action: () => this.downloadAll(), fg: '#e7eaee', sep: 'transparent', h: 26 },
+          { label: 'Copy structure.txt', hint: '', check: '', action: () => this.copyStructure(), fg: '#e7eaee', sep: 'transparent', h: 26 },
+        ],
+      },
+      {
+        name: 'Help', open: S.menu === 'Help', toggle: () => this.setState(s => ({ menu: s.menu === 'Help' ? null : 'Help' })),
+        items: [
+          { label: 'Keyboard shortcuts', hint: '?', check: '', action: () => this.setState({ help: true, menu: null }), fg: '#e7eaee', sep: 'transparent', h: 26 },
+          { label: 'About this engine', hint: '', check: '', action: () => this.setState({ help: true, menu: null }), fg: '#e7eaee', sep: 'transparent', h: 26 },
+        ],
+      },
+    ].map(m => ({
+      ...m,
+      bg: m.open ? '#1e2227' : 'transparent',
+      fg: m.open ? '#e7eaee' : '#b9c0c8',
+    }));
+
+    /* --- bottom drawer tabs --- */
+    const tabKeys = ['findings', 'objects', 'structure', 'output', 'log', 'errors'];
+    const tabLabels = {
+      findings: 'Findings', objects: 'Objects', structure: 'structure.txt',
+      output: 'Output', log: 'Log', errors: 'Blind spots',
+    };
+    const badges = {
+      findings: String((R && R.findings ? R.findings.length : 0)),
+      objects: String((R && R.objectRows ? R.objectRows.length : 0)),
+      structure: '', output: '1', log: String(S.log.length), errors: '',
+    };
+    const tabs = tabKeys.map(k => ({
+      label: tabLabels[k], badge: badges[k],
+      mark: S.tab === k ? acc : 'transparent',
+      fg: S.tab === k ? '#e7eaee' : '#9aa3ad',
+      badgeColor: k === 'findings' && R && R.findings && R.findings.some(f => f.result === 'flagged') ? RED : DIM,
+      warn: k === 'errors' && S.log.some(l => l[0] === 'ERROR'),
+      select: () => this.setState({ tab: k, drawerOpen: true, drawerH: S.drawerH < 60 ? 232 : S.drawerH }),
+    }));
+
+    /* --- the legend --- */
+    const layerCounts = {
+      zip: S.nodes.filter(n => n.kind === 'source' || n.kind === 'entry').length,
+      xml: S.nodes.filter(n => n.kind === 'xml').length,
+      payload: S.nodes.filter(isPay).length,
+      fn: S.nodes.filter(n => n.kind === 'analyzer').length,
+    };
+    const legend = [
+      { key: 'zip', label: 'REVISIONS → XREF', count: layerCounts.zip, fg: '#9aa3ad', swatch: '1.3px solid #39414a' },
+      { key: 'xml', label: 'OBJECT GRAPH', count: layerCounts.xml, fg: acc, swatch: '1.5px solid ' + acc },
+      { key: 'payload', label: 'PAYLOAD SURFACE', count: layerCounts.payload, fg: '#f3c5c8', swatch: '1.4px dashed #8f3338' },
+      { key: 'fn', label: 'CHECKS', count: layerCounts.fn, fg: acc, swatch: '1.2px solid #323a43' },
+    ].map(l => ({
+      ...l,
+      toggle: () => this.setState(s => ({ hideLayers: { ...s.hideLayers, [l.key]: !s.hideLayers[l.key] } })),
+    }));
+
+    const findingsFlagged = R && R.findings ? R.findings.filter(x => x.result === 'flagged').length : 0;
+
+    return {
+      accent: acc,
+      fileRef: this.fileRef, filterRef: this.filterRef, canvasRef: this.canvasRef,
+      onPick: this.onPick, openFile: this.openFile, run: this.run,
+      loadClean: this.loadSample('clean'), loadLoaded: this.loadSample('loaded'),
+      onDragOver: this.onDragOver, onDrop: this.onDrop, onWheel: this.onWheel,
+      startPan: this.startPan, onMinimap: this.onMinimap,
+      fit: this.fit, relayout: this.relayout, zoomIn: this.zoomIn, zoomOut: this.zoomOut,
+      cycleAccent: this.cycleAccent, toggleMinimap: this.toggleMinimap, focusInspector: this.focusInspector,
+      closeHelp: this.closeHelp, downloadAll: this.downloadAll,
+      onFilter: this.onFilter, filter: S.filter,
+      menus, groups, nodes: nodesView, wires,
+      isEmpty: !ready && !S.busy,
+      hasGraph: nodesView.length > 0,
+      busy: S.busy, busyLabel: S.busyLabel,
+      help: S.help, toast: S.toast,
+      titleLine: S.fileName
+        ? `${S.fileName} — pdf_engine v1.0.0${ready ? '' : ' · not authored'}`
+        : 'no specimen loaded — pdf_engine v1.0.0',
+      outDirLine: S.fileName ? `~/Documents/${S.fileName.replace(/\.[^.]+$/, '')} output/` : '~/Documents/',
+      engineLine: S.engineError ? 'engine failed: ' + S.engineError : (S.engine ? 'engine ready · CompressionStream' : 'loading engine…'),
+      engineColor: S.engineError ? RED : (S.engine ? OK : WARN),
+      runLabel: S.busy ? (S.fileBytes ? 'Reading…' : 'Authoring…')
+        : (S.fileBytes ? 'Re-dissect' : (ready ? 'Re-author' : 'Author')),
+      runGlyph: S.busy ? '◌' : '▷',
+      runBg: S.engine ? acc : '#1b1e22',
+      runFg: S.engine ? '#0e0f11' : '#666e78',
+      flags: [
+        ['--deep', S.deep, 'deep'], ['--report-only', S.reportOnly, 'reportOnly'], ['--verbose', S.verbose, 'verbose'],
+      ].map(([label, on, key]) => ({
+        label, toggle: () => this.toggleFlag(key),
+        bd: on ? acc : '#2a2f36', fg: on ? acc : DIM, bg: on ? '#172029' : 'transparent',
+      })),
+      artifactLine: ready
+        ? `${R.objects} objects · ${R.pages} page(s) · ${findingsFlagged} flagged · ${Math.round(S.elapsed)} ms`
+        : (S.engine ? 'no run yet' : ''),
+      artifactColor: findingsFlagged ? RED : '#9aa3ad',
+      zoomLabel: Math.round(S.zoom * 100) + '%',
+      worldTransform: `translate(${S.pan.x}px,${S.pan.y}px) scale(${S.zoom})`,
+      gridImage: grid === 'none' ? 'none'
+        : grid === 'lines' ? 'linear-gradient(to right, #1a1d21 1px, transparent 1px), linear-gradient(#1a1d21 1px, transparent 1px)'
+        : 'radial-gradient(#1f2429 1px, transparent 1px)',
+      gridSize: grid === 'lines' ? `${26 * S.zoom}px 100%, 100% ${26 * S.zoom}px` : `${22 * S.zoom}px ${22 * S.zoom}px`,
+      gridPos: `${S.pan.x}px ${S.pan.y}px`,
+      dropOutline: S.dropping ? `2px dashed ${acc}` : 'none',
+      showMinimap: S.minimap && nodesView.length > 0 && this.props.showMinimap !== false,
+      minimap: nodesView.map(n => {
+        const node = byId[n.id];
+        return {
+          l: (node.x * 0.075 + 4) + 'px', t: (node.y * 0.075 + 4) + 'px',
+          w: Math.max(5, 212 * 0.075) + 'px', h: Math.max(3, (40 + node.rows.length * 15 + 7) * 0.075) + 'px',
+          bg: node.id === S.sel ? acc : (isPay(node) ? REDBD : (node.state === 'gap' ? '#7a5a22' : '#2f363d')),
+        };
+      }),
+      legend,
+      findings, objects,
+      tabs, tabMeta: ready ? `${R.objects} objects · ${R.pages} page(s)` : '',
+      isFindings: S.tab === 'findings',
+      isObjects: S.tab === 'objects',
+      isStructure: S.tab === 'structure',
+      isOutput: S.tab === 'output',
+      isLog: S.tab === 'log',
+      isErrors: S.tab === 'errors',
+      structureTxt: S.structureTxt || 'Author the document to render structure.txt.',
+      structureH: Math.max(120, S.drawerH - 60),
+      drawerH: S.drawerOpen ? S.drawerH : 30,
+      drawerToggleGlyph: S.drawerOpen ? '▾' : '▴',
+      drawerResizeDisplay: S.drawerOpen ? 'block' : 'none',
+      outputs: ready ? [{
+        path: S.fileName || 'coroners-table.pdf', size: this.bytes(R.bytes.length), glyph: '▤',
+        view: () => this.setState({ tab: 'structure' }), download: () => this.downloadAll(),
+      }] : [],
+      logLines: (S.log.length ? S.log : [['INFO', 'no run yet — press R to author the document']]).map(l => ({
+        lvl: l[0], msg: l[1],
+        lvlColor: l[0] === 'ERROR' ? RED : (l[0] === 'WARN' ? WARN : DIM),
+      })),
+      errHead: 'Blind spots — absent analyzer, not an error',
+      errHeadColor: DIM,
+      errText: 'The engine has no analyzer for these surfaces. Their absence from the findings table means "not implemented", not "not present".',
+      blindSpots: [
+        { fn: 'parse_encryption()', what: 'encrypted PDFs', status: 'not implemented',
+          color: WARN,
+          detail: 'The reader reports /Encrypt and stops. Decrypting an RC4 or AES document needs the standard security handler; this engine does not implement it, so an encrypted file cannot be dissected beyond its trailer.' },
+        { fn: 'decode_image_streams()', what: 'DCTDecode / JPXDecode payloads', status: 'partial',
+          color: DIM,
+          detail: 'Image streams are reported by their dictionary and byte length. The pixels are not decoded, so the viewer shows no preview of an embedded image.' },
+        { fn: 'scan_incremental_updates()', what: 'superseded revisions', status: 'partial',
+          color: DIM,
+          detail: 'The /Prev chain is walked and every revision is listed, but only the newest revision of each object number is materialised. The bytes of a superseded revision are not retained for diffing.' },
+        { fn: 'walk_optional_content()', what: 'optional content groups', status: 'partial',
+          color: DIM,
+          detail: '/OCProperties and its /OCGs are read as ordinary dictionaries. The visibility state of each layer is not resolved.' },
+      ],
+      sel: sel ? {
+        title: sel.title, caption: sel.caption,
+        kindLabel: isPay(sel) ? 'PAYLOAD SURFACE · ' + (kindLabel[sel.kind] || 'NODE') : (kindLabel[sel.kind] || 'NODE'),
+        titleColor: isPay(sel) ? '#f3c5c8' : (sel.state === 'gap' ? '#f0dcb4' : '#e7eaee'),
+        badges: sel.badges.map(b => ({ label: b[0], fg: b[1], bd: b[1] === DIM ? '#2a2f36' : b[1] })),
+        hasEntry: false, hasOutput: false,
+        openViewer: () => {}, openEditor: () => {}, download: () => {},
+      } : { title: '—', caption: 'nothing selected', kindLabel: 'INSPECTOR', titleColor: '#9aa3ad', badges: [], hasEntry: false, hasOutput: false, openViewer: () => {}, openEditor: () => {}, download: () => {} },
+      panels,
+      rightModeInspect: true, rightModeView: false,
+      viewer: { meta: sel ? sel.title : '', text: '', prev: () => {}, next: () => {}, download: () => {} },
+      sidebarW: S.sidebarW, sidebarDisplay: S.sidebarOpen ? 'flex' : 'none',
+      sidebarResizeDisplay: S.sidebarOpen ? 'block' : 'none',
+      sidebarOpen: S.sidebarOpen,
+      panelW: S.panelW, panelDisplay: S.panelOpen ? 'flex' : 'none',
+      panelResizeDisplay: S.panelOpen ? 'block' : 'none',
+      panelOpen: S.panelOpen,
+      toggleSidebar: this.toggleSidebar, togglePanel: this.togglePanel, toggleDrawer: this.toggleDrawer,
+      startSidebarResize: this.startSidebarResize, resetSidebarW: this.resetSidebarW,
+      startPanelResize: this.startPanelResize, resetPanelW: this.resetPanelW,
+      startDrawerResize: this.startDrawerResize, resetDrawerH: this.resetDrawerH,
+      fileLabel: S.fileName || 'coroners-table.pdf',
+      fileSize: ready ? this.bytes(R.bytes.length) : '—',
+      fileSub: ready
+        ? `PDF ${R.parsed.version} · ${R.pages} page(s) · ${R.objects} objects`
+        : 'not authored yet',
+      dotColor: findingsFlagged ? RED : (ready ? OK : WARN),
+      shortcuts: [
+        { key: 'O', what: 'open a .pdf' }, { key: 'R', what: 'author the document' },
+        { key: 'F', what: 'fit the graph' }, { key: 'L', what: 'auto-layout' },
+        { key: 'M', what: 'minimap' }, { key: '1…6', what: 'bottom panel tabs' },
+        { key: '/', what: 'focus the filter' },
+        { key: 'drag', what: 'node / canvas' }, { key: 'wheel', what: 'zoom at cursor' },
+        { key: 'Esc', what: 'close the overlay' },
+      ],
+    };
+  }
+
+  copyStructure = () => {
+    const txt = this.state.structureTxt || '';
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).then(
+      () => this.toast('structure.txt copied'),
+      () => this.toast('clipboard refused'));
+    else this.toast('no clipboard available');
+  };
+}
+</script>
+</body>
+</html>

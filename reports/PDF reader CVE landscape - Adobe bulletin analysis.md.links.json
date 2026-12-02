@@ -1,0 +1,2461 @@
+{
+ "file": "PDF reader CVE landscape - Adobe bulletin analysis.md",
+ "checked": 350,
+ "live": 309,
+ "blocked": 41,
+ "dead": 0,
+ "skipped": 0,
+ "results": [
+  {
+   "url": "https://cveawg.mitre.org/api/cve/<CVE-ID",
+   "verdict": "blocked",
+   "status": 400,
+   "note": "HTTP Error 400: Bad Request",
+   "ok": false
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20726",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20727",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20728",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20729",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20730",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20731",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20733",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20734",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20735",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20736",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20747",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20748",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20749",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-20765",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30279",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30280",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30284",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30301",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30302",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30303",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30304",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30305",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30306",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30310",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30311",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-30312",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-34094",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-34095",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-34096",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-34097",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-34098",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-34099",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-34100",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-34101",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-34129",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-34130",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-39383",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-39420",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-39422",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-39423",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-39424",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-39425",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-39426",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-41830",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-41831",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-41832",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-41833",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-41834",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-41835",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-41869",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-45107",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-45112",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-49530",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-49531",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-49532",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-49533",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-49534",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2024-49535",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-24431",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-27158",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-27159",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-27160",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-27161",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-27162",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-27163",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-27164",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-27174",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-43550",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-43573",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-43574",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-43575",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-43576",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-43577",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-43578",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-43579",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-47111",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-47112",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-54255",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-54257",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-64785",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-64786",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-64787",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2025-64899",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-27220",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-27221",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-27278",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-34621",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-34622",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-34626",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47911",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47912",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47913",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47914",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47915",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47916",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47917",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47918",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47919",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47920",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47921",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47923",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47924",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47925",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47926",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47937",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47952",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47955",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47959",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47961",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-47965",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-48373",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-79907",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-79908",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-79909",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-79910",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-80159",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-80160",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-80161",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-80162",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81973",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81975",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81976",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81977",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81978",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81979",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81980",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81981",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81982",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81983",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81984",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81985",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81986",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81987",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81988",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81989",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81990",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81991",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81992",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81993",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81994",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81996",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81997",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-82001",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat-android.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat-android/apsb24-50.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb24-07.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb24-29.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb24-57.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb24-70.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb24-92.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb25-119.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb25-14.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb25-57.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb25-85.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb26-141.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb26-26.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb26-43.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb26-44.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb26-63.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/reader-mobile.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2024.json.gz",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/<CVE-ID",
+   "verdict": "blocked",
+   "status": 400,
+   "note": "HTTP Error 400: Bad Request",
+   "ok": false
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20726",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20727",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20728",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20729",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20730",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20731",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20733",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20734",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20735",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20736",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20747",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20748",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20749",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20765",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30279",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30280",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30284",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30301",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30302",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30303",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30304",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30305",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30306",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30310",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30311",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-30312",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34094",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34095",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34096",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34097",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34098",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34099",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34100",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34101",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34129",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34130",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39383",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39420",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39422",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39423",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39424",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39425",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39426",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-41830",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-41831",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-41832",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-41833",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-41834",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-41835",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-41869",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-45107",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-45112",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-49530",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-49531",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-49532",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-49533",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-49534",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-49535",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24431",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27158",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27159",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27160",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27161",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27162",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27163",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27164",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27174",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-43550",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-43573",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-43574",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-43575",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-43576",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-43577",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-43578",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-43579",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-47111",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-47112",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54255",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54257",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64785",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64786",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64787",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64899",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-27220",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-27221",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-27278",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34621",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34622",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34626",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47911",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47912",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47913",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47914",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47915",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47916",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47917",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47918",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47919",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47920",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47921",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47923",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47924",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47925",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47926",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47937",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47952",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47955",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47959",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47961",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47965",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48373",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79907",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79908",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79909",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79910",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80159",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80160",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80161",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80162",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81973",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81975",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81976",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81977",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81978",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81979",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81980",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81981",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81982",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81983",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81984",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81985",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81986",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81987",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81988",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81989",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81990",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81991",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81992",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81993",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81994",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81996",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81997",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82001",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=<CVE-ID",
+   "verdict": "blocked",
+   "status": 400,
+   "note": "HTTP Error 400: Bad Request",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20250809223736/https://helpx.adobe.com/security/products/reader-mobile.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://web.archive.org/web/20260124065432/https://helpx.adobe.com/security/products/acrobat-android.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20260216155157/https://helpx.adobe.com/security/products/acrobat-android/apsb24-50.html",
+   "verdict": "blocked",
+   "status": null,
+   "note": "host refused after retries",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20260917061504/https://helpx.adobe.com/security/products/acrobat/apsb24-92.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20260917061512/https://helpx.adobe.com/security/products/acrobat/apsb26-26.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20260917061601/https://helpx.adobe.com/security/products/acrobat/apsb25-119.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20260917061736/https://helpx.adobe.com/security/products/acrobat/apsb26-141.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20260917061922/https://helpx.adobe.com/security/products/acrobat/apsb25-57.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20260917061928/https://helpx.adobe.com/security/products/acrobat/apsb26-63.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20260917150235/https://helpx.adobe.com/security/products/acrobat/apsb26-43.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20260917185107/https://helpx.adobe.com/security/products/acrobat/apsb26-44.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20261004204252/https://helpx.adobe.com/security/products/acrobat/apsb24-70.html",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://web.archive.org/web/20261016225021/https://helpx.adobe.com/security/products/acrobat.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20261017035341/https://helpx.adobe.com/security/products/acrobat/apsb25-85.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20261019180947/https://helpx.adobe.com/security/products/acrobat/apsb24-07.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20261019182249/https://helpx.adobe.com/security/products/acrobat/apsb25-14.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20261024161537/https://helpx.adobe.com/security/products/acrobat/apsb24-29.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://web.archive.org/web/20261027114908/https://helpx.adobe.com/security/products/acrobat/apsb24-57.html",
+   "verdict": "blocked",
+   "status": 429,
+   "note": "rate limited",
+   "ok": false
+  },
+  {
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-34621",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2023-1890",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2023-1901",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2023-1905",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2023-1906",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2023-1908",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2023-1909",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2023-1910",
+   "verdict": "blocked",
+   "status": null,
+   "note": "timed out",
+   "ok": false
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2024-1946",
+   "verdict": "blocked",
+   "status": null,
+   "note": "timed out",
+   "ok": false
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2024-1952",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2024-2002",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2024-2003",
+   "verdict": "blocked",
+   "status": null,
+   "note": "timed out",
+   "ok": false
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2024-2009",
+   "verdict": "blocked",
+   "status": null,
+   "note": "timed out",
+   "ok": false
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2024-2011",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2024-2064",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2024-2070",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2024-2076",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2025-2134",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2025-2135",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2025-2136",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2025-2159",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2025-2170",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.talosintelligence.com/vulnerability_reports/TALOS-2025-2222",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  }
+ ],
+ "skipped_urls": []
+}

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=PDF Coroner's Table
+Comment=Offline PDF authoring engine and forensic dissector
+Exec=pdf-coroners-table
+Icon=pdf-coroners-table
+Terminal=false
+Categories=Office;Utility;Development;
+MimeType=application/pdf;
+StartupWMClass=pdf-coroners-table

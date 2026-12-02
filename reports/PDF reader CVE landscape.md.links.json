@@ -1,0 +1,284 @@
+{
+ "file": "PDF reader CVE landscape.md",
+ "checked": 39,
+ "live": 34,
+ "blocked": 5,
+ "dead": 0,
+ "skipped": 0,
+ "results": [
+  {
+   "url": "https://cveawg.mitre.org/api/cve/CVE-2026-34621",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://github.com/advisories/GHSA-hq66-cqwq-w95j",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb24-29.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb26-141.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb26-43.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://helpx.adobe.com/security/products/acrobat/apsb26-44.html",
+   "verdict": "blocked",
+   "status": 403,
+   "note": "403 to automated clients",
+   "ok": false
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2011-10030",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-4472",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-8291",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3781",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-38784",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-35985",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-36664",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-37330",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-38560",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-39493",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-39542",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-40194",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-40472",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-12753",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-29510",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-29511",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-33869",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-33870",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-33871",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34098",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34099",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-13941",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27837",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125396",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23512",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25961",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91812",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-34621",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.foxit.com/support/security-bulletins/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.mozilla.org/en-US/security/advisories/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  },
+  {
+   "url": "https://www.zerodayinitiative.com/advisories/published/2026/",
+   "verdict": "live",
+   "status": 200,
+   "note": null,
+   "ok": true
+  }
+ ],
+ "skipped_urls": []
+}

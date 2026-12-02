@@ -1,0 +1,22 @@
+#!/bin/sh
+# pdf-coroners-table — launcher.
+#
+# Runs the Electron app from the installed prefix. The system electron is used
+# rather than a bundled copy, so the package stays small and the browser
+# engine is the one the distribution already trusts.
+set -e
+
+PREFIX=/usr/lib/pdf-coroners-table
+
+if command -v electron >/dev/null 2>&1; then
+    ELECTRON=electron
+elif [ -x /usr/lib/electron/electron ]; then
+    ELECTRON=/usr/lib/electron/electron
+elif [ -x /usr/lib64/electron/electron ]; then
+    ELECTRON=/usr/lib64/electron/electron
+else
+    echo "pdf-coroners-table: electron not found" >&2
+    exit 1
+fi
+
+exec "$ELECTRON" "$PREFIX" "$@"
